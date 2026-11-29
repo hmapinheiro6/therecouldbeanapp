@@ -2,9 +2,9 @@
   "campaign": "catalog-10k",
   "target": 10000,
   "deadline": null,
-  "checked_at": "2026-11-29T00:06:56Z",
-  "status": "quota_deferred",
-  "published_products": 9407,
+  "checked_at": "2026-11-29T08:04:48Z",
+  "status": "target_reached",
+  "published_products": 10000,
   "source_candidates": {
     "winget": 13397,
     "scoop-extras": 2307,
@@ -12,11 +12,11 @@
     "flathub": 0
   },
   "source_errors": {},
-  "remaining_candidates": 4394,
-  "held": 2790,
-  "published_by_campaign": 6313,
-  "checked_total": 7976,
-  "publication_rows_written": 69510,
+  "remaining_candidates": 3622,
+  "held": 3030,
+  "published_by_campaign": 6833,
+  "checked_total": 8714,
+  "publication_rows_written": 75750,
   "execution": "github-hosted",
-  "workflow_url": "https://github.com/hmapinheiro6/therecouldbeanapp/actions/runs/46204015544"
+  "workflow_url": "https://github.com/hmapinheiro6/therecouldbeanapp/actions/runs/46240059217"
 }
