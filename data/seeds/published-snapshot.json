@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-01T02:42:25.031Z",
+  "exported_at": "2026-12-01T03:08:07.430Z",
   "environment": "production",
-  "publication_revision": 8256,
+  "publication_revision": 8408,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -428,6 +428,32 @@
       "url_aliases": []
     },
     {
+      "slug": "3d-slicer-11986697",
+      "name": "3D Slicer",
+      "canonical_url": "https://slicer.org",
+      "short_description": "3D Slicer: Medical image processing and visualization system.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "3D Slicer",
+      "first_seen_at": "2026-12-01T03:03:27Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:27Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://slicer.org",
+      "identity_evidence_text": "3D Slicer image computing platform | 3D Slicer",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/slicer",
+          "external_id": "slicer",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "3df-zephyr-free-5dc9f758",
       "name": "3DF Zephyr Free",
       "canonical_url": "https://3dflow.net/3df-zephyr-free",
@@ -683,6 +709,32 @@
           "source_url": "https://formulae.brew.sh/cask/4k-video-downloader",
           "external_id": "4k-video-downloader",
           "discovered_at": "2026-11-16T09:48:14Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "4k-video-downloader-plus-0391f24f",
+      "name": "4K Video Downloader Plus",
+      "canonical_url": "https://4kdownload.com/products/videodownloader",
+      "short_description": "4K Video Downloader Plus: Free video downloader.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "4K Video Downloader Plus",
+      "first_seen_at": "2026-12-01T03:03:30Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:30Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://4kdownload.com/products/videodownloader",
+      "identity_evidence_text": "4K Video Downloader Plus | Free Download from YouTube, TikTok, Facebook, SoundCloud | 4K Download",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/4k-video-downloader+",
+          "external_id": "4k-video-downloader+",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -2893,6 +2945,32 @@
           "source_url": "https://formulae.brew.sh/cask/avtouchbar",
           "external_id": "avtouchbar",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "avbeam-eff27c30",
+      "name": "AVbeam",
+      "canonical_url": "https://speechpulse.com/avbeam-software-store/avbeam",
+      "short_description": "AVbeam: Audio file similarity viewer.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "AVbeam",
+      "first_seen_at": "2026-12-01T03:03:31Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:31Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://speechpulse.com/avbeam-software-store/avbeam",
+      "identity_evidence_text": "SpeechPulse",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/avbeam",
+          "external_id": "avbeam",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -7552,6 +7630,32 @@
       "url_aliases": []
     },
     {
+      "slug": "aloha-browser-4383c221",
+      "name": "Aloha Browser",
+      "canonical_url": "https://alohabrowser.com",
+      "short_description": "Aloha Browser: Web browser focused on privacy.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Aloha Browser",
+      "first_seen_at": "2026-12-01T03:03:41Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:41Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://alohabrowser.com",
+      "identity_evidence_text": "Aloha Browser — Private browsing with built-in VPN",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/aloha-browser",
+          "external_id": "aloha-browser",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "alpaca-electron-ca3f3d3d",
       "name": "Alpaca Electron",
       "canonical_url": "https://github.com/ItsPi3141/alpaca-electron",
@@ -11017,6 +11121,32 @@
       "url_aliases": []
     },
     {
+      "slug": "applite-aa7e50ae",
+      "name": "Applite",
+      "canonical_url": "https://applite.app",
+      "short_description": "Applite: User-friendly GUI app for Homebrew.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Applite",
+      "first_seen_at": "2026-12-01T03:03:22Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:22Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://applite.app",
+      "identity_evidence_text": "Applite: an app store for the apps that aren’t on the App Store",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/applite",
+          "external_id": "applite",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "apprise-8ba5fc78",
       "name": "Apprise",
       "canonical_url": "https://github.com/caronc/apprise",
@@ -12923,6 +13053,32 @@
       "url_aliases": []
     },
     {
+      "slug": "astropad-studio-f7914a7f",
+      "name": "Astropad Studio",
+      "canonical_url": "https://astropad.com",
+      "short_description": "Astropad Studio: Turn your iPad into a professional drawing tablet.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Astropad Studio",
+      "first_seen_at": "2026-12-01T03:03:46Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:46Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://astropad.com",
+      "identity_evidence_text": "Astropad | Pro Tech for the Apple Ecosystem",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/astropad-studio",
+          "external_id": "astropad-studio",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "astutemanager-8c9898d7",
       "name": "AstuteManager",
       "canonical_url": "https://astutegraphics.com/astutemanager",
@@ -14769,6 +14925,32 @@
       "url_aliases": []
     },
     {
+      "slug": "avec-3e558886",
+      "name": "Avec",
+      "canonical_url": "https://avec.ai",
+      "short_description": "Avec: Email client for Gmail.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Avec",
+      "first_seen_at": "2026-12-01T03:03:21Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:21Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://avec.ai",
+      "identity_evidence_text": "Avec - Handle your inbox in one minute a day",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/avec",
+          "external_id": "avec",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "avendo-97183396",
       "name": "Avendo",
       "canonical_url": "https://avendo-app.com/en/download",
@@ -16589,6 +16771,32 @@
       "url_aliases": []
     },
     {
+      "slug": "bambu-suite-a96377d4",
+      "name": "Bambu Suite",
+      "canonical_url": "https://bambulab.com/en/download/suite",
+      "short_description": "Bambu Suite: Software for laser cutting, blade cutting and pen drawing.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Bambu Suite",
+      "first_seen_at": "2026-12-01T03:03:20Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:20Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://bambulab.com/en/download/suite",
+      "identity_evidence_text": "Software Bambu Suite | Bambu Lab",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/bambusuite",
+          "external_id": "bambusuite",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "bandicam-ac510dad",
       "name": "Bandicam",
       "canonical_url": "https://bandicam.com",
@@ -16688,6 +16896,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/t/the-sz/Banks/1.05/the-sz.Banks.locale.en-US.yaml",
           "external_id": "the-sz.Banks",
           "discovered_at": "2026-11-17T12:20:03Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "banktivity-14d34c93",
+      "name": "Banktivity",
+      "canonical_url": "https://iggsoftware.com/banktivity",
+      "short_description": "Banktivity: App to manage bank accounts in one place.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Banktivity",
+      "first_seen_at": "2026-12-01T03:03:40Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:40Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://iggsoftware.com/banktivity",
+      "identity_evidence_text": "Banktivity — Personal Finance Software for Mac, iPhone and iPad",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/banktivity",
+          "external_id": "banktivity",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -18981,6 +19215,32 @@
       "url_aliases": []
     },
     {
+      "slug": "betterdisplay-7bb85cf9",
+      "name": "BetterDisplay",
+      "canonical_url": "https://betterdisplay.pro",
+      "short_description": "BetterDisplay: Display management tool.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "BetterDisplay",
+      "first_seen_at": "2026-12-01T03:03:40Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:40Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://betterdisplay.pro",
+      "identity_evidence_text": "BetterDisplay Pro | Unlock Your Mac Displays",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/betterdisplay",
+          "external_id": "betterdisplay",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "bettermacwidgets-8a398f38",
       "name": "BetterMacWidgets",
       "canonical_url": "https://bettermacwidgets.de",
@@ -19392,6 +19652,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/j/JimmyLv/BibiGPT/4.802.0/JimmyLv.BibiGPT.locale.en-US.yaml",
           "external_id": "JimmyLv.BibiGPT",
           "discovered_at": "2026-11-17T12:17:44Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "bibigpt-3da6c7df",
+      "name": "BibiGPT",
+      "canonical_url": "https://bibigpt.co",
+      "short_description": "BibiGPT: AI video and audio summariser.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "BibiGPT",
+      "first_seen_at": "2026-12-01T03:03:20Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:20Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://bibigpt.co",
+      "identity_evidence_text": "视频总结｜B站 YouTube 一键出文字视频总结｜B站 YouTube 一键出文字",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/bibigpt",
+          "external_id": "bibigpt",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -22494,6 +22780,32 @@
           "source_url": "https://formulae.brew.sh/cask/bookwright",
           "external_id": "bookwright",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "bookends-3bb886e0",
+      "name": "Bookends",
+      "canonical_url": "https://sonnysoftware.com/bookends-for-mac",
+      "short_description": "Bookends: Reference management and bibliography software.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Bookends",
+      "first_seen_at": "2026-12-01T03:03:28Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:28Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://sonnysoftware.com/bookends-for-mac",
+      "identity_evidence_text": "Bookends — Bookends for Mac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/bookends",
+          "external_id": "bookends",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -26979,6 +27291,32 @@
       "url_aliases": []
     },
     {
+      "slug": "calendar-366-ii-6d8995b4",
+      "name": "Calendar 366 II",
+      "canonical_url": "https://nspektor.com/calendar366/mac",
+      "short_description": "Calendar 366 II: Menu bar calendar for events and reminders.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Calendar 366 II",
+      "first_seen_at": "2026-12-01T03:03:26Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:26Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://nspektor.com/calendar366/mac",
+      "identity_evidence_text": "Calendar 366 – Calendar & Tasks for iPhone, iPad, Apple Watch & Mac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/calendar-366",
+          "external_id": "calendar-366",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "calendartask-0ffc2c54",
       "name": "CalendarTask",
       "canonical_url": "https://xdiarys.com",
@@ -29992,6 +30330,32 @@
       "url_aliases": []
     },
     {
+      "slug": "cheetah3d-b62d2642",
+      "name": "Cheetah3D",
+      "canonical_url": "https://cheetah3d.com",
+      "short_description": "Cheetah3D: 3D modelling, rendering and animation software.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Cheetah3D",
+      "first_seen_at": "2026-12-01T03:03:28Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:28Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://cheetah3d.com",
+      "identity_evidence_text": "Cheetah3D - 3D Software for Mac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/cheetah3d",
+          "external_id": "cheetah3d",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "cheezypizza-cc3ba1f5",
       "name": "CheezyPizza",
       "canonical_url": "https://cheezypizza.in",
@@ -30091,6 +30455,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/i/iChemLabs/ChemScribble/1.1.0/iChemLabs.ChemScribble.locale.en-US.yaml",
           "external_id": "iChemLabs.ChemScribble",
           "discovered_at": "2026-11-17T12:17:36Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "cherry-studio-bc06f82c",
+      "name": "Cherry Studio",
+      "canonical_url": "https://cherry-ai.com",
+      "short_description": "Cherry Studio: Desktop client that supports multiple LLM providers.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Cherry Studio",
+      "first_seen_at": "2026-12-01T03:03:32Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:32Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://cherry-ai.com",
+      "identity_evidence_text": "Cherry Studio 官方网站 - 全能 AI 工作站",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/cherry-studio",
+          "external_id": "cherry-studio",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -32410,6 +32800,32 @@
       "url_aliases": []
     },
     {
+      "slug": "cleanmymac-d5215d0d",
+      "name": "CleanMyMac",
+      "canonical_url": "https://macpaw.com/cleanmymac",
+      "short_description": "CleanMyMac: Tool to remove unnecessary files and folders from disk.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "CleanMyMac",
+      "first_seen_at": "2026-12-01T03:03:30Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:30Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://macpaw.com/cleanmymac",
+      "identity_evidence_text": "CleanMyMac: The best Mac cleaner & maintenance software",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/cleanmymac",
+          "external_id": "cleanmymac",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "cleanmymac-cli-3b3741ca",
       "name": "CleanMyMac CLI",
       "canonical_url": "https://github.com/MacPaw/cleanmymac-cli",
@@ -34656,6 +35072,32 @@
           "source_url": "https://formulae.brew.sh/cask/codeedit",
           "external_id": "codeedit",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "codeexpander-d534d8ce",
+      "name": "CodeExpander",
+      "canonical_url": "https://codeexpander.com",
+      "short_description": "CodeExpander: Text expansion, screenshot & annotation, and clipboard management tool.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "CodeExpander",
+      "first_seen_at": "2026-12-01T03:03:44Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:44Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://codeexpander.com",
+      "identity_evidence_text": "CodeExpander Pro - Text Expand, Screenshot & Clipboard",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/codeexpander",
+          "external_id": "codeexpander",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -39315,6 +39757,32 @@
       "url_aliases": []
     },
     {
+      "slug": "crystalviewer-005f6ce3",
+      "name": "CrystalViewer",
+      "canonical_url": "https://crystalmaker.com/crystalviewer/index.html",
+      "short_description": "CrystalViewer: Interactive galleries of 3D crystal & molecular structures.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "CrystalViewer",
+      "first_seen_at": "2026-12-01T03:03:28Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:28Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://crystalmaker.com/crystalviewer/index.html",
+      "identity_evidence_text": "Download CrystalViewer 11 for Mac & Windows (Free Demo)",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/crystalviewer",
+          "external_id": "crystalviewer",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "csmesh-bcb90f66",
       "name": "CsMesh",
       "canonical_url": "https://github.com/nRafinia/CsMesh",
@@ -40896,6 +41364,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/d/DuxburySystems/DBT/15.1.0002/DuxburySystems.DBT.locale.en-US.yaml",
           "external_id": "DuxburySystems.DBT",
           "discovered_at": "2026-11-17T12:17:00Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "dbx-f0354cc6",
+      "name": "DBX",
+      "canonical_url": "https://dbxio.com",
+      "short_description": "DBX: Database management tool.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "DBX",
+      "first_seen_at": "2026-12-01T03:03:46Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:46Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://dbxio.com",
+      "identity_evidence_text": "DBX - 25MB，管理100+种数据库！",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/dbx",
+          "external_id": "dbx",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -47943,6 +48437,32 @@
       "url_aliases": []
     },
     {
+      "slug": "discord-9cbed52d",
+      "name": "Discord",
+      "canonical_url": "https://discord.com",
+      "short_description": "Discord: Voice and text chat software.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Discord",
+      "first_seen_at": "2026-12-01T03:03:37Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:37Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://discord.com",
+      "identity_evidence_text": "Discord - Group Chat That’s All Fun & Games",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/discord",
+          "external_id": "discord",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "discord-drover-4b1c4082",
       "name": "Discord Drover",
       "canonical_url": "https://github.com/hdrover/discord-drover",
@@ -49451,6 +49971,32 @@
       "url_aliases": []
     },
     {
+      "slug": "dockfix-90d453c8",
+      "name": "DockFix",
+      "canonical_url": "https://dockfix.app",
+      "short_description": "DockFix: Dock replacement.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "DockFix",
+      "first_seen_at": "2026-12-01T03:03:40Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:40Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://dockfix.app",
+      "identity_evidence_text": "DockFix · Customize your macOS Dock",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/dockfix",
+          "external_id": "dockfix",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "dockflow-51bf7687",
       "name": "DockFlow",
       "canonical_url": "https://dockflow.appitstudio.com",
@@ -50442,6 +50988,32 @@
           "source_url": "https://formulae.brew.sh/cask/dorso",
           "external_id": "dorso",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "dot-95ffa905",
+      "name": "Dot",
+      "canonical_url": "https://trydot.app",
+      "short_description": "Dot: Menu bar calendar with meeting reminders.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Dot",
+      "first_seen_at": "2026-12-01T03:03:42Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:42Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://trydot.app",
+      "identity_evidence_text": "Dot — Menu Bar Calendar for Mac with Meeting Reminders",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/dot",
+          "external_id": "dot",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -52727,6 +53299,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/t/Timeular/EARLY/6.9.6/Timeular.EARLY.locale.en-US.yaml",
           "external_id": "Timeular.EARLY",
           "discovered_at": "2026-11-17T12:20:00Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "ebmac-d4c45713",
+      "name": "EBMac",
+      "canonical_url": "https://ebstudio.info/manual/EBMac",
+      "short_description": "EBMac: Electronic dictionary viewer.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "EBMac",
+      "first_seen_at": "2026-12-01T03:03:26Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:26Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://ebstudio.info/manual/EBMac",
+      "identity_evidence_text": "EBMac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/ebmac",
+          "external_id": "ebmac",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -75357,6 +75955,32 @@
       "url_aliases": []
     },
     {
+      "slug": "gqrx-b44b79c2",
+      "name": "Gqrx",
+      "canonical_url": "https://gqrx.dk",
+      "short_description": "Gqrx: Software-defined radio receiver powered by GNU Radio and Qt.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Gqrx",
+      "first_seen_at": "2026-12-01T03:03:27Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:27Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://gqrx.dk",
+      "identity_evidence_text": "Gqrx SDR – Open source software defined radio by Alexandru Csete OZ9AEC",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/gqrx",
+          "external_id": "gqrx",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "grabber-6ef8e08d",
       "name": "Grabber",
       "canonical_url": "https://bionus.org/imgbrd-grabber/index.html",
@@ -87055,6 +87679,32 @@
       "url_aliases": []
     },
     {
+      "slug": "intellidock-2d3ca198",
+      "name": "IntelliDock",
+      "canonical_url": "https://mightymac.app/intellidock",
+      "short_description": "IntelliDock: Hides the Dock when it is overlapped by a window.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "IntelliDock",
+      "first_seen_at": "2026-12-01T03:03:32Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:32Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://mightymac.app/intellidock",
+      "identity_evidence_text": "IntelliDock | MightyMac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/intellidock",
+          "external_id": "intellidock",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "intelligent-terminal-67f60b06",
       "name": "Intelligent Terminal",
       "canonical_url": "https://github.com/microsoft/intelligent-terminal",
@@ -88956,6 +89606,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/j/Jalyro/Convert/0.9.36/Jalyro.Convert.locale.en-US.yaml",
           "external_id": "Jalyro.Convert",
           "discovered_at": "2026-11-17T12:17:39Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "jamkazam-f0e7ae99",
+      "name": "JamKazam",
+      "canonical_url": "https://jamkazam.com",
+      "short_description": "JamKazam: Low-latency rehearsing, jamming and performing.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "JamKazam",
+      "first_seen_at": "2026-12-01T03:03:25Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:25Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://jamkazam.com",
+      "identity_evidence_text": "JamKazam | Play Music Live With Others Over The Internet",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/jamkazam",
+          "external_id": "jamkazam",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -92901,6 +93577,32 @@
       "url_aliases": []
     },
     {
+      "slug": "keycue-22c227f0",
+      "name": "KeyCue",
+      "canonical_url": "https://ergonis.com/keycue",
+      "short_description": "KeyCue: Finds, learns and remembers keyboard shortcuts.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "KeyCue",
+      "first_seen_at": "2026-12-01T03:03:23Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:23Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://ergonis.com/keycue",
+      "identity_evidence_text": "Keyboard Shortcuts for Mac made easy | KeyCueToggle Menu",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/keycue",
+          "external_id": "keycue",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "keyecho-4d41b26c",
       "name": "KeyEcho",
       "canonical_url": "https://github.com/ZacharyL2/KeyEcho",
@@ -95716,6 +96418,32 @@
       "url_aliases": []
     },
     {
+      "slug": "kunkun-f06805b4",
+      "name": "Kunkun",
+      "canonical_url": "https://kunkun.sh",
+      "short_description": "Kunkun: App launcher.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Kunkun",
+      "first_seen_at": "2026-12-01T03:03:33Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:33Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://kunkun.sh",
+      "identity_evidence_text": "Kunkun",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/kunkun",
+          "external_id": "kunkun",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "kusto-terminal-b39c3185",
       "name": "Kusto Terminal",
       "canonical_url": "https://github.com/basaba/kusto-terminal",
@@ -96543,6 +97271,32 @@
           "source_url": "https://formulae.brew.sh/cask/ltx-desktop",
           "external_id": "ltx-desktop",
           "discovered_at": "2026-11-29T07:53:33Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "labplot-8183cbeb",
+      "name": "LabPlot",
+      "canonical_url": "https://labplot.kde.org",
+      "short_description": "LabPlot: Data visualization and analysis software.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "LabPlot",
+      "first_seen_at": "2026-12-01T03:03:36Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:36Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://labplot.kde.org",
+      "identity_evidence_text": "Home",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/labplot",
+          "external_id": "labplot",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -103836,6 +104590,32 @@
       "url_aliases": []
     },
     {
+      "slug": "lyric-fever-073a1657",
+      "name": "Lyric Fever",
+      "canonical_url": "https://github.com/aviwadhwa2003/LyricFever",
+      "short_description": "Lyric Fever: Lyrics for Apple Music and Spotify.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Lyric Fever",
+      "first_seen_at": "2026-12-01T03:03:20Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:20Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/aviwadhwa2003/LyricFever",
+      "identity_evidence_text": "GitHub - aviwadhwa2003/LyricFever: Best Spotify & Apple Music Lyrics experience for macOS (spiritual successor to LyricsX) · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/lyric-fever",
+          "external_id": "lyric-fever",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "lyricify-65b0ba00",
       "name": "Lyricify",
       "canonical_url": "https://lyricify.app",
@@ -105682,6 +106462,32 @@
       "url_aliases": []
     },
     {
+      "slug": "macpacker-e1028e7c",
+      "name": "MacPacker",
+      "canonical_url": "https://macpacker.app",
+      "short_description": "MacPacker: Archive manager.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "MacPacker",
+      "first_seen_at": "2026-12-01T03:03:43Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:43Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://macpacker.app",
+      "identity_evidence_text": "MacPacker — Preview & Extract Any Archive on macOS",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/macpacker",
+          "external_id": "macpacker",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "macparakeet-cad4d1bf",
       "name": "MacParakeet",
       "canonical_url": "https://macparakeet.com",
@@ -105911,6 +106717,32 @@
           "source_url": "https://formulae.brew.sh/cask/macwinzipper",
           "external_id": "macwinzipper",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "macx-dvd-ripper-pro-1b39ea3b",
+      "name": "MacX DVD Ripper Pro",
+      "canonical_url": "https://macxdvd.com/mac-dvd-ripper-pro",
+      "short_description": "MacX DVD Ripper Pro: DVD ripping application.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "MacX DVD Ripper Pro",
+      "first_seen_at": "2026-12-01T03:03:28Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:28Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://macxdvd.com/mac-dvd-ripper-pro",
+      "identity_evidence_text": "[OFFCIAL] MacX DVD Ripper Pro - Fast Rip Any DVD to MP4 Mac iPhone iPad Android",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/macx-dvd-ripper-pro",
+          "external_id": "macx-dvd-ripper-pro",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -108186,6 +109018,32 @@
       "url_aliases": []
     },
     {
+      "slug": "marta-file-manager-176bf3d8",
+      "name": "Marta File Manager",
+      "canonical_url": "https://marta.sh",
+      "short_description": "Marta File Manager: Extensible two-pane file manager.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Marta File Manager",
+      "first_seen_at": "2026-12-01T03:03:44Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:44Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://marta.sh",
+      "identity_evidence_text": "Marta File Manager",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/marta",
+          "external_id": "marta",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "marvel-06472a68",
       "name": "Marvel",
       "canonical_url": "https://marvelapp.com",
@@ -108467,6 +109325,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/r/RodZill4/MaterialMaker/1.7/RodZill4.MaterialMaker.locale.en-US.yaml",
           "external_id": "RodZill4.MaterialMaker",
           "discovered_at": "2026-11-17T12:19:35Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "material-maker-e059a74c",
+      "name": "Material Maker",
+      "canonical_url": "https://rodzilla.itch.io/material-maker",
+      "short_description": "Material Maker: Procedural material authoring and 3D painting tool based on the Godot Engine.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Material Maker",
+      "first_seen_at": "2026-12-01T03:03:30Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:30Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://rodzilla.itch.io/material-maker",
+      "identity_evidence_text": "Material Maker by RodZilla",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/material-maker",
+          "external_id": "material-maker",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -112762,6 +113646,32 @@
       "url_aliases": []
     },
     {
+      "slug": "minmaxcal-430e396a",
+      "name": "MinMaxCal",
+      "canonical_url": "https://mikemcquaid.com/minmaxcal",
+      "short_description": "MinMaxCal: Minimal menu bar calendar, maximal full-screen notifications.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "MinMaxCal",
+      "first_seen_at": "2026-12-01T03:03:32Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:32Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://mikemcquaid.com/minmaxcal",
+      "identity_evidence_text": "MinMaxCal | Mike McQuaid",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/minmaxcal",
+          "external_id": "minmaxcal",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "mind-collected-4522befc",
       "name": "Mind Collected",
       "canonical_url": "https://dextronet.com/mind-collected",
@@ -113511,6 +114421,32 @@
           "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
           "external_id": "1d9b4e94e32ec4718acdacecd01e7c3ee5c30a3888ab2fe7e43d6a8d2a11b4bc",
           "discovered_at": "2026-11-16T10:00:00Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "mirai-c9eb0025",
+      "name": "Mirai",
+      "canonical_url": "https://trymirai.com",
+      "short_description": "Mirai: Inference engine for AI models.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Mirai",
+      "first_seen_at": "2026-12-01T03:03:43Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:43Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://trymirai.com",
+      "identity_evidence_text": "Mirai Labs - On-Device AI Lab for Apple Silicon",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/mirai",
+          "external_id": "mirai",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -115781,6 +116717,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/r/RethunkTech/Mortar/0.5.0/RethunkTech.Mortar.locale.en-US.yaml",
           "external_id": "RethunkTech.Mortar",
           "discovered_at": "2026-11-17T12:19:33Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "mos-a93458be",
+      "name": "Mos",
+      "canonical_url": "https://mos.caldis.me",
+      "short_description": "Mos: Smooths scrolling and set mouse scroll directions independently.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Mos",
+      "first_seen_at": "2026-12-01T03:03:44Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:44Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://mos.caldis.me",
+      "identity_evidence_text": "Mos | Smooth scrolling for mouse wheels on macOS",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/mos",
+          "external_id": "mos",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -123898,6 +124860,32 @@
       "url_aliases": []
     },
     {
+      "slug": "nisus-thesaurus-e3cf41ce",
+      "name": "Nisus Thesaurus",
+      "canonical_url": "https://nisus.com/Thesaurus",
+      "short_description": "Nisus Thesaurus: Electronic thesaurus for the 'Service' menu.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Nisus Thesaurus",
+      "first_seen_at": "2026-12-01T03:03:23Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:23Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://nisus.com/Thesaurus",
+      "identity_evidence_text": "Nisus Thesaurus - free thesaurus for macOS",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/nisus-thesaurus",
+          "external_id": "nisus-thesaurus",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "nittray-29725568",
       "name": "NitTray",
       "canonical_url": "https://github.com/LinkaiQi/NitTray",
@@ -125773,6 +126761,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/w/writingdeveloper/Notro/2.10.3/writingdeveloper.Notro.locale.en-US.yaml",
           "external_id": "writingdeveloper.Notro",
           "discovered_at": "2026-11-17T12:20:17Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "noun-project-903c037f",
+      "name": "Noun Project",
+      "canonical_url": "https://thenounproject.com",
+      "short_description": "Noun Project: Icon manager.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Noun Project",
+      "first_seen_at": "2026-12-01T03:03:21Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:21Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://thenounproject.com",
+      "identity_evidence_text": "10M Free Icons & Stock Photos | SVG & PNG | Download Today",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/noun-project",
+          "external_id": "noun-project",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -135197,6 +136211,32 @@
       "url_aliases": []
     },
     {
+      "slug": "oversight-efc709cf",
+      "name": "OverSight",
+      "canonical_url": "https://objective-see.org/products/oversight.html",
+      "short_description": "OverSight: Monitors computer mic and webcam.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "OverSight",
+      "first_seen_at": "2026-12-01T03:03:23Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:23Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://objective-see.org/products/oversight.html",
+      "identity_evidence_text": "Objective-See: OverSight",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/oversight",
+          "external_id": "oversight",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "overcaption-092b04e6",
       "name": "Overcaption",
       "canonical_url": "https://overcaption.com",
@@ -137480,6 +138520,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/s/streamingdv/PXPlay/3.1.1/streamingdv.PXPlay.locale.en-US.yaml",
           "external_id": "streamingdv.PXPlay",
           "discovered_at": "2026-11-17T12:19:53Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "pxplay-b0a80b3d",
+      "name": "PXPlay",
+      "canonical_url": "https://streamingdv.github.io/pxplay",
+      "short_description": "PXPlay: Third-party Remote Play client for PlayStation consoles.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "PXPlay",
+      "first_seen_at": "2026-12-01T03:03:21Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:21Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://streamingdv.github.io/pxplay",
+      "identity_evidence_text": "PXPlay | Help",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/pxplay",
+          "external_id": "pxplay",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -140158,6 +141224,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/s/SaturninTheAlien/PekkaKana2/1.5.0/SaturninTheAlien.PekkaKana2.locale.en-US.yaml",
           "external_id": "SaturninTheAlien.PekkaKana2",
           "discovered_at": "2026-11-17T12:19:39Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "pen-52ce0abc",
+      "name": "Pen",
+      "canonical_url": "https://pen.dev",
+      "short_description": "Pen: Agentic design canvas.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Pen",
+      "first_seen_at": "2026-12-01T03:03:38Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:38Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://pen.dev",
+      "identity_evidence_text": "pen.dev - Claude and ChatGPT Design Canvas",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/pen",
+          "external_id": "pen",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -149432,6 +150524,32 @@
       "url_aliases": []
     },
     {
+      "slug": "pulsar-f7a37ec0",
+      "name": "Pulsar",
+      "canonical_url": "https://pulsar-edit.dev",
+      "short_description": "Pulsar: Text editor.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Pulsar",
+      "first_seen_at": "2026-12-01T03:03:31Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:31Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://pulsar-edit.dev",
+      "identity_evidence_text": "Pulsar Edit",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/pulsar",
+          "external_id": "pulsar",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "pulse-2d5b2b04",
       "name": "Pulse",
       "canonical_url": "https://pulse.egoist.dev",
@@ -154476,6 +155594,32 @@
       "url_aliases": []
     },
     {
+      "slug": "rambox-4bdd3194",
+      "name": "Rambox",
+      "canonical_url": "https://rambox.app",
+      "short_description": "Rambox: Workspace simplifier - to organize your workspace and boost your productivity.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Rambox",
+      "first_seen_at": "2026-12-01T03:03:42Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:42Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://rambox.app",
+      "identity_evidence_text": "Digital Workspace Software for Multiple Apps and Accounts",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/rambox",
+          "external_id": "rambox",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "ramme-c3fc2e9f",
       "name": "Ramme",
       "canonical_url": "https://github.com/terkelg/ramme",
@@ -159026,6 +160170,32 @@
       "url_aliases": []
     },
     {
+      "slug": "retrace-544b05a9",
+      "name": "Retrace",
+      "canonical_url": "https://retrace.to",
+      "short_description": "Retrace: Local-first screen recording and search application.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Retrace",
+      "first_seen_at": "2026-12-01T03:03:29Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:29Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://retrace.to",
+      "identity_evidence_text": "Retrace - Your Screen History, Searchable & Local",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/retrace",
+          "external_id": "retrace",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "retro-tetris-0a70ef08",
       "name": "Retro Tetris",
       "canonical_url": "https://github.com/rugbedbugg/Retro-Tetris",
@@ -160040,6 +161210,32 @@
       "url_aliases": []
     },
     {
+      "slug": "rive-a69034dd",
+      "name": "Rive",
+      "canonical_url": "https://rive.app",
+      "short_description": "Rive: Design tool that creates functional graphics.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Rive",
+      "first_seen_at": "2026-12-01T03:03:35Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:35Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://rive.app",
+      "identity_evidence_text": "Rive: agent-native 2D and 3D engine for games, apps, and UI",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/rive",
+          "external_id": "rive",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "riverscript-5cb871b3",
       "name": "RiverScript",
       "canonical_url": "https://riverscript.com",
@@ -160770,6 +161966,32 @@
           "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
           "external_id": "e99e6c790a30676aa60592b9a3b41e4b6bedd2e4e54fd5989fba8ee3ec75ca8f",
           "discovered_at": "2026-11-16T10:00:00Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "roslynpad-b00211db",
+      "name": "RoslynPad",
+      "canonical_url": "https://roslynpad.net",
+      "short_description": "RoslynPad: C# editor and runner based on Roslyn.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "RoslynPad",
+      "first_seen_at": "2026-12-01T03:03:34Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:34Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://roslynpad.net",
+      "identity_evidence_text": "RoslynPad",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/roslynpad",
+          "external_id": "roslynpad",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -162907,6 +164129,32 @@
       "url_aliases": []
     },
     {
+      "slug": "sjmcl-c1dd15e8",
+      "name": "SJMCL",
+      "canonical_url": "https://mc.sjtu.cn/sjmcl",
+      "short_description": "SJMCL: Minecraft launcher built with the community.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "SJMCL",
+      "first_seen_at": "2026-12-01T03:03:38Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:38Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://mc.sjtu.cn/sjmcl",
+      "identity_evidence_text": "SJMC Launcher | 新一代开源跨平台 Minecraft 启动器",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/sjmcl",
+          "external_id": "sjmcl",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "sjtu-canvas-helper-0007ca65",
       "name": "SJTU Canvas Helper",
       "canonical_url": "https://github.com/Okabe-Rintarou-0/SJTU-Canvas-Helper",
@@ -163968,6 +165216,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/d/dzonder/sshells/0.1.5/dzonder.sshells.locale.en-US.yaml",
           "external_id": "dzonder.sshells",
           "discovered_at": "2026-11-17T12:17:02Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "ssl-download-manager-19da7e6d",
+      "name": "SSL Download Manager",
+      "canonical_url": "https://solidstatelogic.com/ssl-download-manager",
+      "short_description": "SSL Download Manager: Software manager for SSL plug-ins.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "SSL Download Manager",
+      "first_seen_at": "2026-12-01T03:03:36Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:36Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://solidstatelogic.com/ssl-download-manager",
+      "identity_evidence_text": "Solid State Logic Download Manager",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/ssl-download-manager",
+          "external_id": "ssl-download-manager",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -166934,6 +168208,32 @@
       "url_aliases": []
     },
     {
+      "slug": "scroll-42c4333d",
+      "name": "Scroll",
+      "canonical_url": "https://ryanhanson.dev/scroll",
+      "short_description": "Scroll: Configure scrolling on Trackpad and Magic Mouse.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Scroll",
+      "first_seen_at": "2026-12-01T03:03:36Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:36Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://ryanhanson.dev/scroll",
+      "identity_evidence_text": "Scroll",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/scroll",
+          "external_id": "scroll",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "scroll-reverser-d7bc6b3d",
       "name": "Scroll Reverser",
       "canonical_url": "https://pilotmoon.com/scrollreverser",
@@ -166955,6 +168255,32 @@
           "source_url": "https://formulae.brew.sh/cask/scroll-reverser",
           "external_id": "scroll-reverser",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "scrolla-0fd73b90",
+      "name": "Scrolla",
+      "canonical_url": "https://scrolla.app",
+      "short_description": "Scrolla: Scroll with the keyboard using Vim motions.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Scrolla",
+      "first_seen_at": "2026-12-01T03:03:26Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:26Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://scrolla.app",
+      "identity_evidence_text": "Scrolla",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/scrolla",
+          "external_id": "scrolla",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -169646,6 +170972,32 @@
       "url_aliases": []
     },
     {
+      "slug": "sharepod-eed0a37d",
+      "name": "Sharepod",
+      "canonical_url": "https://getsharepod.com",
+      "short_description": "Sharepod: Transfer music from iOS to Macs or PC.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Sharepod",
+      "first_seen_at": "2026-12-01T03:03:38Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:38Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://getsharepod.com",
+      "identity_evidence_text": "Transfer iPhone and iPod Music to Mac or PC · Sharepod",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/sharepod",
+          "external_id": "sharepod",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "sharik-ac9e381f",
       "name": "Sharik",
       "canonical_url": "https://github.com/marchellodev/sharik",
@@ -170429,6 +171781,32 @@
           "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
           "external_id": "bbc20bbb2b4fb2b1bf113fb16d9c0869678c6180c1d68e46c3403e82d9602d2d",
           "discovered_at": "2026-11-16T10:00:00Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "shortcutor-97917b5b",
+      "name": "Shortcutor",
+      "canonical_url": "https://shortcutor.com",
+      "short_description": "Shortcutor: iOS shortcuts editor.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Shortcutor",
+      "first_seen_at": "2026-12-01T03:03:31Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:31Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://shortcutor.com",
+      "identity_evidence_text": "Shortcutor.com - Edit and manage Siri Shortcuts",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/shortcutor",
+          "external_id": "shortcutor",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -171391,6 +172769,32 @@
           "source_url": "https://formulae.brew.sh/cask/silhouette-studio",
           "external_id": "silhouette-studio",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "siliconscope-718a3b3f",
+      "name": "SiliconScope",
+      "canonical_url": "https://siliconscope.calidalab.ai",
+      "short_description": "SiliconScope: System monitor for Apple Silicon with ANE, Media Engine and bandwidth tracking.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "SiliconScope",
+      "first_seen_at": "2026-12-01T03:03:37Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:37Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://siliconscope.calidalab.ai",
+      "identity_evidence_text": "SiliconScope — Apple Silicon system monitor",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/siliconscope",
+          "external_id": "siliconscope",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -174230,6 +175634,32 @@
       "url_aliases": []
     },
     {
+      "slug": "smartsynchronize-f592354f",
+      "name": "SmartSynchronize",
+      "canonical_url": "https://syntevo.com/smartsynchronize",
+      "short_description": "SmartSynchronize: File and directory compare tool.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "SmartSynchronize",
+      "first_seen_at": "2026-12-01T03:03:34Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:34Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://syntevo.com/smartsynchronize",
+      "identity_evidence_text": "SmartSynchronize | File Manager and Compare ToolSmartSynchronize",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/smartsynchronize",
+          "external_id": "smartsynchronize",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "smartsystemmenu-71221b8e",
       "name": "SmartSystemMenu",
       "canonical_url": "https://github.com/AlexanderPro/SmartSystemMenu",
@@ -174667,6 +176097,32 @@
           "source_url": "https://formulae.brew.sh/cask/snapmotion",
           "external_id": "snapmotion",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "snapndrag-f8b62f6a",
+      "name": "SnapNDrag",
+      "canonical_url": "https://yellowmug.com/snapndrag",
+      "short_description": "SnapNDrag: Screen capture application.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "SnapNDrag",
+      "first_seen_at": "2026-12-01T03:03:32Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:32Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://yellowmug.com/snapndrag",
+      "identity_evidence_text": "SnapNDrag - Powerful Yet Easy",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/snapndrag",
+          "external_id": "snapndrag",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -182947,6 +184403,32 @@
       "url_aliases": []
     },
     {
+      "slug": "supremo-9ae93efa",
+      "name": "Supremo",
+      "canonical_url": "https://supremocontrol.com",
+      "short_description": "Supremo: Remote desktop software.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Supremo",
+      "first_seen_at": "2026-12-01T03:03:22Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:22Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://supremocontrol.com",
+      "identity_evidence_text": "Supremo | The best remote desktop software for PC and Mac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/supremo",
+          "external_id": "supremo",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "supysonic-8732189f",
       "name": "Supysonic",
       "canonical_url": "https://github.com/spl0k/supysonic",
@@ -183519,6 +185001,32 @@
       "url_aliases": []
     },
     {
+      "slug": "swiftformat-for-xcode-0610bb0d",
+      "name": "SwiftFormat for Xcode",
+      "canonical_url": "https://github.com/nicklockwood/SwiftFormat",
+      "short_description": "SwiftFormat for Xcode: Xcode Extension for reformatting Swift code.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "SwiftFormat for Xcode",
+      "first_seen_at": "2026-12-01T03:03:41Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:41Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/nicklockwood/SwiftFormat",
+      "identity_evidence_text": "GitHub - nicklockwood/SwiftFormat: A command-line tool and Xcode Extension for formatting Swift code · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/swiftformat-for-xcode",
+          "external_id": "swiftformat-for-xcode",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "swiftlist-2297bfbc",
       "name": "SwiftList",
       "canonical_url": "https://github.com/SwiftList/SwiftList",
@@ -183540,6 +185048,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/s/SwiftList/SwiftList/4.2.2/SwiftList.SwiftList.locale.en-US.yaml",
           "external_id": "SwiftList.SwiftList",
           "discovered_at": "2026-11-17T12:19:50Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "swiftplantumlapp-e4ce558a",
+      "name": "SwiftPlantUMLApp",
+      "canonical_url": "https://github.com/MarcoEidinger/SwiftPlantUML-Xcode-Extension",
+      "short_description": "SwiftPlantUMLApp: Generate and view a class diagram for Swift code in Xcode.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "SwiftPlantUMLApp",
+      "first_seen_at": "2026-12-01T03:03:31Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:31Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/MarcoEidinger/SwiftPlantUML-Xcode-Extension",
+      "identity_evidence_text": "GitHub - MarcoEidinger/SwiftPlantUML-Xcode-Extension: Xcode Extension for generating class diagrams from Swift code (powered by PlantUML) · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/swiftplantumlapp",
+          "external_id": "swiftplantumlapp",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -186412,6 +187946,32 @@
       "url_aliases": []
     },
     {
+      "slug": "table-tool-c5326a45",
+      "name": "Table Tool",
+      "canonical_url": "https://github.com/jakob/TableTool",
+      "short_description": "Table Tool: CSV file editor.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Table Tool",
+      "first_seen_at": "2026-12-01T03:03:30Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:30Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/jakob/TableTool",
+      "identity_evidence_text": "GitHub - jakob/TableTool: A simple CSV editor for the Mac · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/table-tool",
+          "external_id": "table-tool",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "table-view-9e2e24c0",
       "name": "Table View",
       "canonical_url": "https://github.com/vantoan1511/table-view",
@@ -186511,6 +188071,32 @@
           "source_url": "https://formulae.brew.sh/cask/tablepro",
           "external_id": "tablepro",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "tabletist-81092d63",
+      "name": "Tabletist",
+      "canonical_url": "https://igor.works/tabletist",
+      "short_description": "Tabletist: Database client for PostgreSQL, MySQL, SQLite, BigQuery and data files.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Tabletist",
+      "first_seen_at": "2026-12-01T03:03:20Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:20Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://igor.works/tabletist",
+      "identity_evidence_text": "Tabletist",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/tabletist",
+          "external_id": "tabletist",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -190476,6 +192062,32 @@
       "url_aliases": []
     },
     {
+      "slug": "there-ad71be32",
+      "name": "There",
+      "canonical_url": "https://there.pm",
+      "short_description": "There: Tool to display the local times of friends, teammates, cities or any time zone.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "There",
+      "first_seen_at": "2026-12-01T03:03:38Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:38Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://there.pm",
+      "identity_evidence_text": "There - Timezones in your menubar",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/there",
+          "external_id": "there",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "thermal-5817fe84",
       "name": "Thermal",
       "canonical_url": "https://github.com/gitthermal/thermal",
@@ -191927,6 +193539,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/m/Microsoft/TimeTravelDebugging/1.11.611.0/Microsoft.TimeTravelDebugging.locale.en-US.yaml",
           "external_id": "Microsoft.TimeTravelDebugging",
           "discovered_at": "2026-11-17T12:18:11Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "timemachinestatus-58788907",
+      "name": "TimeMachineStatus",
+      "canonical_url": "https://github.com/lukepistrol/TimeMachineStatus",
+      "short_description": "TimeMachineStatus: Menu bar app to show Time Machine information.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "TimeMachineStatus",
+      "first_seen_at": "2026-12-01T03:03:26Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:26Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/lukepistrol/TimeMachineStatus",
+      "identity_evidence_text": "GitHub - lukepistrol/TimeMachineStatus: TimeMachineStatus is a little menu bar application for macOS which aims to show more useful information than the system default. · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/timemachinestatus",
+          "external_id": "timemachinestatus",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -195568,6 +197206,32 @@
       "url_aliases": []
     },
     {
+      "slug": "tree-outliner-70904731",
+      "name": "Tree Outliner",
+      "canonical_url": "https://noteifyapp.com/tree-outliner",
+      "short_description": "Tree Outliner: Text outliner.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Tree Outliner",
+      "first_seen_at": "2026-12-01T03:03:22Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:22Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://noteifyapp.com/tree-outliner",
+      "identity_evidence_text": "Tree Outliner — A text outliner for nonlinear thinking",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/tree-outliner",
+          "external_id": "tree-outliner",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "treesize-33effa75",
       "name": "TreeSize",
       "canonical_url": "https://jam-software.com/treesize",
@@ -195987,6 +197651,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/c/CeruleanStudios/Trillian/6.6.0.19/CeruleanStudios.Trillian.locale.en-US.yaml",
           "external_id": "CeruleanStudios.Trillian",
           "discovered_at": "2026-11-17T12:16:38Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "trim-enabler-021a8a21",
+      "name": "Trim Enabler",
+      "canonical_url": "https://cindori.org/trimenabler",
+      "short_description": "Trim Enabler: Enable trim for SSD performance.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Trim Enabler",
+      "first_seen_at": "2026-12-01T03:03:23Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:23Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://cindori.org/trimenabler",
+      "identity_evidence_text": "Trim Enabler: The #1 Mac SSD performance app. Enable Trim on macOS and speed up your Mac drive.",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/trim-enabler",
+          "external_id": "trim-enabler",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -196897,6 +198587,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/t/Tutanota/Tutanota/368.261109.0/Tutanota.Tutanota.locale.en-US.yaml",
           "external_id": "Tutanota.Tutanota",
           "discovered_at": "2026-11-17T12:20:02Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "tuta-mail-6dfcad34",
+      "name": "Tuta Mail",
+      "canonical_url": "https://tuta.com",
+      "short_description": "Tuta Mail: Email client.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Tuta Mail",
+      "first_seen_at": "2026-12-01T03:03:32Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:32Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://tuta.com",
+      "identity_evidence_text": "Tuta: Turn ON privacy for free with secure emails, calendars & contacts | Tuta",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/tuta-mail",
+          "external_id": "tuta-mail",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -201910,6 +203626,32 @@
       "url_aliases": []
     },
     {
+      "slug": "valkey-admin-e6c645ce",
+      "name": "Valkey Admin",
+      "canonical_url": "https://valkey-admin.valkey.io",
+      "short_description": "Valkey Admin: Administration tool for Valkey clusters and standalone instances.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Valkey Admin",
+      "first_seen_at": "2026-12-01T03:03:31Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:31Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://valkey-admin.valkey.io",
+      "identity_evidence_text": "Valkey Admin | Valkey Admin",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/valkey-admin",
+          "external_id": "valkey-admin",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "vane-3e0cd328",
       "name": "Vane",
       "canonical_url": "https://github.com/ItzCrazyKns/Vane",
@@ -203210,6 +204952,32 @@
       "url_aliases": []
     },
     {
+      "slug": "vibetunnel-02312322",
+      "name": "VibeTunnel",
+      "canonical_url": "https://vibetunnel.sh",
+      "short_description": "VibeTunnel: Turn any browser into your terminal.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "VibeTunnel",
+      "first_seen_at": "2026-12-01T03:03:30Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:30Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://vibetunnel.sh",
+      "identity_evidence_text": "Vibetunnel: Your Mac Terminal in Any Browser | Secure & Retro",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/vibetunnel",
+          "external_id": "vibetunnel",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "vicesharp-dac23d25",
       "name": "ViceSharp",
       "canonical_url": "https://github.com/sharpninja/vice-sharp",
@@ -203959,6 +205727,32 @@
           "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
           "external_id": "5bf7b1eda45284aea6ebb1c3229deeeed21cd8aedc9882d04b4258833b3d56cc",
           "discovered_at": "2026-11-16T10:00:00Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "vimr-d897ef71",
+      "name": "VimR",
+      "canonical_url": "https://github.com/qvacua/vimr",
+      "short_description": "VimR: GUI for the Neovim text editor.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "VimR",
+      "first_seen_at": "2026-12-01T03:03:43Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:43Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/qvacua/vimr",
+      "identity_evidence_text": "GitHub - qvacua/vimr: VimR — Neovim GUI for macOS in Swift · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/vimr",
+          "external_id": "vimr",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -216693,6 +218487,32 @@
       "url_aliases": []
     },
     {
+      "slug": "windowkeys-df94ad88",
+      "name": "WindowKeys",
+      "canonical_url": "https://apptorium.com/windowkeys",
+      "short_description": "WindowKeys: Window-tiling keyboard shortcuts.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "WindowKeys",
+      "first_seen_at": "2026-12-01T03:03:34Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:34Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://apptorium.com/windowkeys",
+      "identity_evidence_text": "WindowKeys – Apptorium",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/windowkeys",
+          "external_id": "windowkeys",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "windowmanager-fe0dd1be",
       "name": "WindowManager",
       "canonical_url": "https://desksoft.com/WindowManager.htm",
@@ -221818,6 +223638,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/n/nasiridrishi/Yank/1.0.3/nasiridrishi.Yank.locale.en-US.yaml",
           "external_id": "nasiridrishi.Yank",
           "discovered_at": "2026-11-17T12:19:09Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "yap-fb9d45ac",
+      "name": "Yap",
+      "canonical_url": "https://frigade.com/yap",
+      "short_description": "Yap: On-device voice dictation.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Yap",
+      "first_seen_at": "2026-12-01T03:03:44Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:44Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://frigade.com/yap",
+      "identity_evidence_text": "Yap voice dictation for macOS",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/yap-app",
+          "external_id": "yap-app",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -244496,6 +246342,32 @@
       "url_aliases": []
     },
     {
+      "slug": "macusb-2fc42553",
+      "name": "macUSB",
+      "canonical_url": "https://macusb.app",
+      "short_description": "macUSB: Tool to create bootable USB installers.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "macUSB",
+      "first_seen_at": "2026-12-01T03:03:36Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:36Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://macusb.app",
+      "identity_evidence_text": "macUSB - The all-in-one bootable USB creator for Mac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/macusb",
+          "external_id": "macusb",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "macai-ecb87edb",
       "name": "macai",
       "canonical_url": "https://github.com/Renset/macai",
@@ -252590,6 +254462,32 @@
       "url_aliases": []
     },
     {
+      "slug": "remanager-5864ed86",
+      "name": "reManager",
+      "canonical_url": "https://github.com/rmitchellscott/reManager",
+      "short_description": "reManager: Desktop app for managing mods on reMarkable tablets.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "reManager",
+      "first_seen_at": "2026-12-01T03:03:25Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:25Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/rmitchellscott/reManager",
+      "identity_evidence_text": "GitHub - rmitchellscott/reManager: Linux, MacOS, Windows, iOS, and Android app for managing mods on reMarkable tablets · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/remanager",
+          "external_id": "remanager",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "resarch-d1454dc3",
       "name": "reSARch",
       "canonical_url": "https://github.com/owayo/re-sar-ch",
@@ -253630,6 +255528,32 @@
       "url_aliases": []
     },
     {
+      "slug": "ruffle-dcc840b4",
+      "name": "ruffle",
+      "canonical_url": "https://ruffle.rs",
+      "short_description": "ruffle: Flash Player emulator.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "ruffle",
+      "first_seen_at": "2026-12-01T03:03:45Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:45Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://ruffle.rs",
+      "identity_evidence_text": "Ruffle - Flash Emulator",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/ruffle",
+          "external_id": "ruffle",
+          "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "rulogman-35f9c0f8",
       "name": "rulogman",
       "canonical_url": "https://github.com/xcomart/rulogman",
@@ -254093,6 +256017,32 @@
           "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
           "external_id": "47352962af87c59f27793ab80c76d536875b36261cdf67d1f33b2347aa7fd66a",
           "discovered_at": "2026-11-16T10:00:00Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "sacnview-4a648ae5",
+      "name": "sACNView",
+      "canonical_url": "https://sacnview.org",
+      "short_description": "sACNView: Tool for monitoring and sending the Streaming ACN lighting control protocol.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "sACNView",
+      "first_seen_at": "2026-12-01T03:03:42Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:42Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://sacnview.org",
+      "identity_evidence_text": "sACNView | sACNView, a tool for sending and receiving the Streaming ACN control protocol",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/sacnview",
+          "external_id": "sacnview",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
@@ -259420,6 +261370,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/e/Enter-tainer/typstyle/0.15.3/Enter-tainer.typstyle.locale.en-US.yaml",
           "external_id": "Enter-tainer.typstyle",
           "discovered_at": "2026-11-17T12:17:07Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "ubar-2ad0f3d0",
+      "name": "uBar",
+      "canonical_url": "https://ubarapp.com",
+      "short_description": "uBar: Dock replacement and taskbar.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "uBar",
+      "first_seen_at": "2026-12-01T03:03:40Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-01T03:03:40Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://ubarapp.com",
+      "identity_evidence_text": "uBar — The Dock Replacement and Taskbar for Mac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/ubar",
+          "external_id": "ubar",
+          "discovered_at": "2026-12-01T03:02:34Z"
         }
       ],
       "url_aliases": []
