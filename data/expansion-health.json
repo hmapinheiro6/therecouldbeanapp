@@ -2,9 +2,9 @@
   "campaign": "catalog-10k",
   "target": 10000,
   "deadline": null,
-  "checked_at": "2026-12-01T23:02:59Z",
+  "checked_at": "2026-12-02T21:59:15Z",
   "status": "target_reached",
-  "published_products": 10202,
+  "published_products": 10272,
   "source_candidates": {
     "winget": 13397,
     "scoop-extras": 2307,
@@ -18,5 +18,5 @@
   "checked_total": 8714,
   "publication_rows_written": 75750,
   "execution": "github-hosted",
-  "workflow_url": "https://github.com/hmapinheiro6/therecouldbeanapp/actions/runs/46765898375"
+  "workflow_url": "https://github.com/hmapinheiro6/therecouldbeanapp/actions/runs/46980123068"
 }
