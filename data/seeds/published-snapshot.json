@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-02T22:00:10.449Z",
+  "exported_at": "2026-12-03T01:07:34.104Z",
   "environment": "production",
-  "publication_revision": 8550,
+  "publication_revision": 8558,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -34921,6 +34921,32 @@
       "url_aliases": []
     },
     {
+      "slug": "clyocloud-e74b0b33",
+      "name": "ClyoCloud",
+      "canonical_url": "https://clyo.cloud",
+      "short_description": "ClyoCloud: Personal cloud storage and media management application built for privacy, efficiency, and aesthetics.",
+      "category_slug": "web-apps",
+      "audience": "Self-hosted software users",
+      "search_aliases": "ClyoCloud",
+      "first_seen_at": "2026-12-03T01:06:55Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-03T01:06:55Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://clyo.cloud",
+      "identity_evidence_text": "ClyoCloud - Media & File Storage Server | ClyoCloud",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Awesome-Selfhosted (CC-BY-SA-3.0)",
+          "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "external_id": "e74b0b33b069c7a974c5d337534ca8f384e5f478e3f6966e6fe5afc2b2a34394",
+          "discovered_at": "2026-12-03T01:06:36Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "clypdat-43d55157",
       "name": "ClypDat",
       "canonical_url": "https://github.com/ClypLabs/ClypDat",
@@ -68641,6 +68667,32 @@
       "url_aliases": []
     },
     {
+      "slug": "friendica-bef0b80c",
+      "name": "Friendica",
+      "canonical_url": "https://friendi.ca",
+      "short_description": "Friendica: Social Communication Server.",
+      "category_slug": "web-apps",
+      "audience": "Self-hosted software users",
+      "search_aliases": "Friendica",
+      "first_seen_at": "2026-12-03T01:06:56Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-03T01:06:56Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://friendi.ca",
+      "identity_evidence_text": "friendica – A Decentralized Social Network",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Awesome-Selfhosted (CC-BY-SA-3.0)",
+          "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "external_id": "bef0b80ca78af4f5a39d94b8d498ae28978ac1fc08e579058c2983772e96dc3d",
+          "discovered_at": "2026-12-03T01:06:36Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "frigate-536ffa35",
       "name": "Frigate",
       "canonical_url": "https://frigate.video",
@@ -85166,7 +85218,7 @@
       "search_aliases": "INGInious",
       "first_seen_at": "2026-11-16T10:05:13Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-01T19:56:25Z",
+      "last_verified_at": "2026-12-03T01:06:57Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://inginious.org/?lang=en",
       "identity_evidence_text": "Your online Teaching Assistant | INGInious",
@@ -134129,7 +134181,7 @@
       "search_aliases": "OpenOLAT",
       "first_seen_at": "2026-11-16T10:02:00Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-01T19:56:29Z",
+      "last_verified_at": "2026-12-03T01:06:59Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://openolat.com/?lang=en",
       "identity_evidence_text": "OpenOlat – Infinite learning",
@@ -229512,6 +229564,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/t/TheZoraiz/ascii-image-converter/1.13.1/TheZoraiz.ascii-image-converter.locale.en-US.yaml",
           "external_id": "TheZoraiz.ascii-image-converter",
           "discovered_at": "2026-11-17T12:20:00Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "asciinema-6360bce4",
+      "name": "asciinema",
+      "canonical_url": "https://asciinema.org",
+      "short_description": "asciinema: Web app for hosting asciicasts.",
+      "category_slug": "web-apps",
+      "audience": "Self-hosted software users",
+      "search_aliases": "asciinema",
+      "first_seen_at": "2026-12-03T01:06:58Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-03T01:06:58Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://asciinema.org",
+      "identity_evidence_text": "Record and share your terminal sessions, the simple way - asciinema.org",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Awesome-Selfhosted (CC-BY-SA-3.0)",
+          "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "external_id": "6360bce4fd71fa3310d7cbc27ba4c99ac16c54ce1e8185416ecfd1f933d845ec",
+          "discovered_at": "2026-12-03T01:06:36Z"
         }
       ],
       "url_aliases": []
