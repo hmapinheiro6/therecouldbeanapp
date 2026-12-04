@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-03T21:47:29.822Z",
+  "exported_at": "2026-12-04T03:36:57.658Z",
   "environment": "production",
-  "publication_revision": 8652,
+  "publication_revision": 8658,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -10511,6 +10511,32 @@
           "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
           "external_id": "2578ec750447af42afdb3a14ab932bbcb67ea78c4d5a6bf3e91adc36c1a304b7",
           "discovered_at": "2026-11-16T10:00:00Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "apache-superset-f294ff32",
+      "name": "Apache Superset",
+      "canonical_url": "https://superset.apache.org",
+      "short_description": "Apache Superset: Modern data exploration platform for visualization and business intelligence.",
+      "category_slug": "web-apps",
+      "audience": "Self-hosted software users",
+      "search_aliases": "Apache Superset",
+      "first_seen_at": "2026-12-04T03:36:16Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-04T03:36:16Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://superset.apache.org",
+      "identity_evidence_text": "Welcome | Superset",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Awesome-Selfhosted (CC-BY-SA-3.0)",
+          "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "external_id": "f294ff32c05c75de8505790a2b8877e9244df5cc28638b99ef1f85ea9ac18306",
+          "discovered_at": "2026-12-04T03:36:02Z"
         }
       ],
       "url_aliases": []
@@ -65993,6 +66019,32 @@
       "url_aliases": []
     },
     {
+      "slug": "fluxer-e17762fe",
+      "name": "Fluxer",
+      "canonical_url": "https://fluxer.com",
+      "short_description": "Fluxer: Instant messaging and VoIP platform built for friends, groups, and communities (alternative to Discord).",
+      "category_slug": "web-apps",
+      "audience": "Self-hosted software users",
+      "search_aliases": "Fluxer",
+      "first_seen_at": "2026-12-04T03:36:16Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-04T03:36:16Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://fluxer.com",
+      "identity_evidence_text": "Fluxer is a free, open source Discord alternative",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Awesome-Selfhosted (CC-BY-SA-3.0)",
+          "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "external_id": "e17762fec40edfeef8ff130e1b7573d5ae4953f2924e2d7bef2c53a0c23bd8d6",
+          "discovered_at": "2026-12-04T03:36:02Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "fluxzero-cli-b2a703e0",
       "name": "Fluxzero CLI",
       "canonical_url": "https://github.com/fluxzero-io/fluxzero-cli",
@@ -85608,7 +85660,7 @@
       "search_aliases": "INGInious",
       "first_seen_at": "2026-11-16T10:05:13Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-03T01:06:57Z",
+      "last_verified_at": "2026-12-04T03:36:17Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://inginious.org/?lang=en",
       "identity_evidence_text": "Your online Teaching Assistant | INGInious",
@@ -134857,7 +134909,7 @@
       "search_aliases": "OpenOLAT",
       "first_seen_at": "2026-11-16T10:02:00Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-03T01:06:59Z",
+      "last_verified_at": "2026-12-04T03:36:20Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://openolat.com/?lang=en",
       "identity_evidence_text": "OpenOlat – Infinite learning",
