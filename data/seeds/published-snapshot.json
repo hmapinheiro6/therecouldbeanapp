@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-05T20:45:08.649Z",
+  "exported_at": "2026-12-05T20:50:56.111Z",
   "environment": "production",
-  "publication_revision": 8934,
+  "publication_revision": 8941,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -39965,6 +39965,32 @@
       "url_aliases": []
     },
     {
+      "slug": "cra-f9cf18c4",
+      "name": "Cra",
+      "canonical_url": "https://crabrowser.app",
+      "short_description": "Cra: Chromium-based web browser.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Cra",
+      "first_seen_at": "2026-12-05T20:50:19Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-05T20:50:19Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://crabrowser.app",
+      "identity_evidence_text": "Cra - Free, open-source Arc replacement for macOS",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/cra",
+          "external_id": "cra",
+          "discovered_at": "2026-12-05T20:49:49Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "craft-7b2a716a",
       "name": "Craft",
       "canonical_url": "https://craft.do",
@@ -60471,7 +60497,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-05T08:21:24Z",
+      "last_verified_at": "2026-12-05T20:50:19Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -97576,6 +97602,32 @@
           "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
           "external_id": "7ef00814d7fd71742d5fe982f2323972ae6730a6f9ec5fd3318af8796ecae580",
           "discovered_at": "2026-11-16T10:00:00Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "kiri-d475ddec",
+      "name": "Kiri",
+      "canonical_url": "https://runkiri.com",
+      "short_description": "Kiri: Container runtime that runs Docker images in a Linux VM.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Kiri",
+      "first_seen_at": "2026-12-05T20:50:18Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-05T20:50:18Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://runkiri.com",
+      "identity_evidence_text": "Kiri: faster Docker alternative and Docker Desktop replacement",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/kiri",
+          "external_id": "kiri",
+          "discovered_at": "2026-12-05T20:49:49Z"
         }
       ],
       "url_aliases": []
@@ -224410,6 +224462,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/w/Winamp/Winamp/5.92.0.10042/Winamp.Winamp.locale.en-US.yaml",
           "external_id": "Winamp.Winamp",
           "discovered_at": "2026-11-17T12:20:14Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "winc-5447aa7f",
+      "name": "Winc",
+      "canonical_url": "https://winc.si",
+      "short_description": "Winc: Code editor. Software application.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Winc",
+      "first_seen_at": "2026-12-05T20:50:18Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-05T20:50:18Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://winc.si",
+      "identity_evidence_text": "Winc: A Fast, Native Code Editor Built in Rust",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/winc",
+          "external_id": "winc",
+          "discovered_at": "2026-12-05T20:49:49Z"
         }
       ],
       "url_aliases": []
