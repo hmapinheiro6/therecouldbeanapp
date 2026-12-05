@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-05T07:43:46.937Z",
+  "exported_at": "2026-12-05T08:21:36.803Z",
   "environment": "production",
-  "publication_revision": 8921,
+  "publication_revision": 8926,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -35493,6 +35493,32 @@
       "url_aliases": []
     },
     {
+      "slug": "cloudroom-399850e1",
+      "name": "Cloudroom",
+      "canonical_url": "https://cloudroom.dev",
+      "short_description": "Cloudroom: Cloud sandboxes for coding agents.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Cloudroom",
+      "first_seen_at": "2026-12-05T08:20:57Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-05T08:20:57Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://cloudroom.dev",
+      "identity_evidence_text": "Cloudroom | open-source cloud agents",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/cloudroom",
+          "external_id": "cloudroom",
+          "discovered_at": "2026-12-05T08:20:02Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "cloudstic-cli-2707b3f9",
       "name": "Cloudstic CLI",
       "canonical_url": "https://github.com/Cloudstic/cli",
@@ -60419,7 +60445,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-04T21:09:08Z",
+      "last_verified_at": "2026-12-05T08:21:24Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -189962,6 +189988,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/s/Swift/Toolchain/6.4.2/Swift.Toolchain.locale.en-US.yaml",
           "external_id": "Swift.Toolchain",
           "discovered_at": "2026-11-17T12:19:50Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "swift-54159d46",
+      "name": "Swift",
+      "canonical_url": "https://swift.im",
+      "short_description": "Swift: XMPP client. Software application.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Swift",
+      "first_seen_at": "2026-12-05T08:20:50Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-05T08:20:50Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://swift.im",
+      "identity_evidence_text": "Swift XMPP Client",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/swift-im",
+          "external_id": "swift-im",
+          "discovered_at": "2026-12-05T08:20:02Z"
         }
       ],
       "url_aliases": []
