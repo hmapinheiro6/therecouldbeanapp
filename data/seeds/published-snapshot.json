@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-05T08:32:09.460Z",
+  "exported_at": "2026-12-05T11:13:31.527Z",
   "environment": "production",
-  "publication_revision": 8926,
+  "publication_revision": 8934,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -3439,6 +3439,32 @@
           "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
           "external_id": "94af853b28d871696a07655b6e8004adb1b80222214b5f2762537aa4f682705d",
           "discovered_at": "2026-11-16T10:00:00Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "aastro-e6384008",
+      "name": "Aastro",
+      "canonical_url": "https://capricont.github.io/aastro-docs",
+      "short_description": "Aastro: Extensible API Gateway written in Go.",
+      "category_slug": "web-apps",
+      "audience": "Self-hosted software users",
+      "search_aliases": "Aastro",
+      "first_seen_at": "2026-12-05T11:12:49Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-05T11:12:49Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://capricont.github.io/aastro-docs",
+      "identity_evidence_text": "Aastro Documentation",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Awesome-Selfhosted (CC-BY-SA-3.0)",
+          "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "external_id": "e6384008e8dc3a9152f930e1e052ab88176bc75a897b57131a74f3f024ec9e3f",
+          "discovered_at": "2026-12-05T11:12:32Z"
         }
       ],
       "url_aliases": []
@@ -87012,7 +87038,7 @@
       "search_aliases": "INGInious",
       "first_seen_at": "2026-11-16T10:05:13Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-04T03:36:17Z",
+      "last_verified_at": "2026-12-05T11:12:51Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://inginious.org/?lang=en",
       "identity_evidence_text": "Your online Teaching Assistant | INGInious",
@@ -136885,7 +136911,7 @@
       "search_aliases": "OpenOLAT",
       "first_seen_at": "2026-11-16T10:02:00Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-04T03:36:20Z",
+      "last_verified_at": "2026-12-05T11:12:52Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://openolat.com/?lang=en",
       "identity_evidence_text": "OpenOlat – Infinite learning",
@@ -179846,6 +179872,32 @@
       "url_aliases": []
     },
     {
+      "slug": "sloptotal-6a7d1909",
+      "name": "SlopTotal",
+      "canonical_url": "https://sloptotal.com",
+      "short_description": "SlopTotal: Detect AI-generated text by running 23 open detectors on your own hardware and showing every engine's score.",
+      "category_slug": "web-apps",
+      "audience": "Self-hosted software users",
+      "search_aliases": "SlopTotal",
+      "first_seen_at": "2026-12-05T11:12:49Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-05T11:12:49Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://sloptotal.com",
+      "identity_evidence_text": "Free AI Detector and AI Checker, No Word Limit | SlopTotal",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Awesome-Selfhosted (CC-BY-SA-3.0)",
+          "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "external_id": "6a7d190954dbfeca45f8f7eabbcbce39365c88b025c8eec0d0c5545676141bf6",
+          "discovered_at": "2026-12-05T11:12:32Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "sloth-942ef53b",
       "name": "Sloth",
       "canonical_url": "https://sveinbjorn.org/sloth",
@@ -183689,6 +183741,32 @@
           "source_url": "https://formulae.brew.sh/cask/spacewalker",
           "external_id": "spacewalker",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "spacebin-38c27989",
+      "name": "Spacebin",
+      "canonical_url": "https://spaceb.in",
+      "short_description": "Spacebin: Pastebin server with server-side syntax highlighting, a JavaScript-free interface, password-encrypted pastes, collections and optional user accounts.",
+      "category_slug": "web-apps",
+      "audience": "Self-hosted software users",
+      "search_aliases": "Spacebin",
+      "first_seen_at": "2026-12-05T11:12:48Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-05T11:12:48Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://spaceb.in",
+      "identity_evidence_text": "Spacebin",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Awesome-Selfhosted (CC-BY-SA-3.0)",
+          "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "external_id": "38c27989fc44d48338b077eef8811fe2813e73495f2771edaca30f4bf91b39cd",
+          "discovered_at": "2026-12-05T11:12:32Z"
         }
       ],
       "url_aliases": []
