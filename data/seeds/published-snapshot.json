@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-08T18:51:36.409Z",
+  "exported_at": "2026-12-08T19:00:27.060Z",
   "environment": "production",
-  "publication_revision": 8962,
+  "publication_revision": 8971,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -60575,7 +60575,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-08T02:31:32Z",
+      "last_verified_at": "2026-12-08T18:59:49Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -97061,6 +97061,32 @@
       "url_aliases": []
     },
     {
+      "slug": "khua-player-9de2a40d",
+      "name": "Khua Player",
+      "canonical_url": "https://khua.app",
+      "short_description": "Khua Player: Video player.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Khua Player",
+      "first_seen_at": "2026-12-08T18:59:48Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-08T18:59:48Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://khua.app",
+      "identity_evidence_text": "Khua Player — A media player built for speed",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/khua",
+          "external_id": "khua",
+          "discovered_at": "2026-12-08T18:59:02Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "kicad-cdacb552",
       "name": "KiCad",
       "canonical_url": "https://kicad.org/download/windows",
@@ -110643,6 +110669,32 @@
           "source_url": "https://formulae.brew.sh/cask/mailsteward",
           "external_id": "mailsteward",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "mailx-4bb70051",
+      "name": "MailX",
+      "canonical_url": "https://mailxapp.com",
+      "short_description": "MailX: Email client.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "MailX",
+      "first_seen_at": "2026-12-08T18:59:49Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-08T18:59:49Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://mailxapp.com",
+      "identity_evidence_text": "MailX：本地优先的 AI 原生邮件客户端",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/mailx",
+          "external_id": "mailx",
+          "discovered_at": "2026-12-08T18:59:02Z"
         }
       ],
       "url_aliases": []
@@ -153566,6 +153618,32 @@
       "url_aliases": []
     },
     {
+      "slug": "programmable-tooltip-270f715f",
+      "name": "Programmable Tooltip",
+      "canonical_url": "https://programmabletooltip.com",
+      "short_description": "Programmable Tooltip: Tooltip with user-defined actions for text selected in any app.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Programmable Tooltip",
+      "first_seen_at": "2026-12-08T18:59:49Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-08T18:59:49Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://programmabletooltip.com",
+      "identity_evidence_text": "Programmable Tooltip for Mac: Select text, take action",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/programmabletooltip",
+          "external_id": "programmabletooltip",
+          "discovered_at": "2026-12-08T18:59:02Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "programmer-dvorak-6a8406ca",
       "name": "Programmer Dvorak",
       "canonical_url": "https://kaufmann.no/roland/dvorak",
@@ -156889,6 +156967,32 @@
           "source_url": "https://formulae.brew.sh/cask/qoder",
           "external_id": "qoder",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "qoder-cn-e67e12e7",
+      "name": "Qoder CN",
+      "canonical_url": "https://qoder.cn",
+      "short_description": "Qoder CN: Agentic coding platform (China edition).",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Qoder CN",
+      "first_seen_at": "2026-12-08T18:59:50Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-08T18:59:50Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://qoder.cn",
+      "identity_evidence_text": "研发编程助手",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/qoder-cn",
+          "external_id": "qoder-cn",
+          "discovered_at": "2026-12-08T18:59:02Z"
         }
       ],
       "url_aliases": []
