@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-08T02:22:12.757Z",
+  "exported_at": "2026-12-08T02:32:05.821Z",
   "environment": "production",
-  "publication_revision": 8950,
+  "publication_revision": 8961,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -29550,6 +29550,32 @@
       "url_aliases": []
     },
     {
+      "slug": "casement-home-07a6f763",
+      "name": "Casement Home",
+      "canonical_url": "https://casement.win",
+      "short_description": "Casement Home: Remote desktop server for Casement clients.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Casement Home",
+      "first_seen_at": "2026-12-08T02:31:31Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-08T02:31:31Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://casement.win",
+      "identity_evidence_text": "Casement — デスクトップアプリを持ち歩こう",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/casement-home",
+          "external_id": "casement-home",
+          "discovered_at": "2026-12-08T02:31:02Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "cashnotify-24e45ff3",
       "name": "CashNotify",
       "canonical_url": "https://cashnotify.com",
@@ -42014,6 +42040,32 @@
           "source_url": "https://formulae.brew.sh/cask/cycling74-max",
           "external_id": "cycling74-max",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "cycliqplus-4767d6f8",
+      "name": "CycliqPlus",
+      "canonical_url": "https://cycliq.com/pages/cycliqplus-desktop",
+      "short_description": "CycliqPlus: Manage and export footage from Cycliq bike cameras.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "CycliqPlus",
+      "first_seen_at": "2026-12-08T02:31:32Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-08T02:31:32Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://cycliq.com/pages/cycliqplus-desktop",
+      "identity_evidence_text": "CycliqPlus Cycling Safety Software - Cycliq - Bike Camera and Safety Lights",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/cycliqplus",
+          "external_id": "cycliqplus",
+          "discovered_at": "2026-12-08T02:31:02Z"
         }
       ],
       "url_aliases": []
@@ -58842,6 +58894,32 @@
       "url_aliases": []
     },
     {
+      "slug": "ente-auth-5661388d",
+      "name": "Ente Auth",
+      "canonical_url": "https://ente.com/auth",
+      "short_description": "Ente Auth: Desktop client for Ente Auth.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Ente Auth",
+      "first_seen_at": "2026-12-08T02:31:32Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-08T02:31:32Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://ente.com/auth",
+      "identity_evidence_text": "Ente Auth - Open source 2FA authenticator, with E2EE backupsGitHubDiscordMastodonX (formerly Twitter)BlueskyRedditInstagramEmailLinkedInGitHubRSS",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/ente-auth",
+          "external_id": "ente-auth",
+          "discovered_at": "2026-12-08T02:31:02Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "ente-cli-0121e40f",
       "name": "Ente CLI",
       "canonical_url": "https://github.com/ente/ente",
@@ -60497,7 +60575,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-07T08:52:53Z",
+      "last_verified_at": "2026-12-08T02:31:32Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -92577,6 +92655,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/r/richscripts/JavaScriptObfuscator/3.4.5/richscripts.JavaScriptObfuscator.locale.en-US.yaml",
           "external_id": "richscripts.JavaScriptObfuscator",
           "discovered_at": "2026-11-17T12:19:37Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "jayjay-1b347b60",
+      "name": "JayJay",
+      "canonical_url": "https://jayjay.hewig.dev",
+      "short_description": "JayJay: Native GUI for Jujutsu version control.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "JayJay",
+      "first_seen_at": "2026-12-08T02:31:31Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-08T02:31:31Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://jayjay.hewig.dev",
+      "identity_evidence_text": "JayJay — Native GUI for Jujutsu (jj) on macOS and Linux",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/jayjay",
+          "external_id": "jayjay",
+          "discovered_at": "2026-12-08T02:31:02Z"
         }
       ],
       "url_aliases": []
@@ -230450,6 +230554,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/t/the-sz/York/1.66/the-sz.York.locale.en-US.yaml",
           "external_id": "the-sz.York",
           "discovered_at": "2026-11-17T12:20:03Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "yosei-aba71925",
+      "name": "Yosei",
+      "canonical_url": "https://yosei.app",
+      "short_description": "Yosei: Remote desktop server.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Yosei",
+      "first_seen_at": "2026-12-08T02:31:32Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-08T02:31:32Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://yosei.app",
+      "identity_evidence_text": "Yosei · Your Mac on your iPhone and iPad",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/yosei",
+          "external_id": "yosei",
+          "discovered_at": "2026-12-08T02:31:02Z"
         }
       ],
       "url_aliases": []
