@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-09T11:46:20.189Z",
+  "exported_at": "2026-12-09T11:57:08.754Z",
   "environment": "production",
-  "publication_revision": 8971,
+  "publication_revision": 8978,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -60575,7 +60575,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-08T18:59:49Z",
+      "last_verified_at": "2026-12-09T11:56:50Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -133567,6 +133567,32 @@
       "url_aliases": []
     },
     {
+      "slug": "ohmyshot-61ab590b",
+      "name": "OhMyShot",
+      "canonical_url": "https://ohmyshot.org",
+      "short_description": "OhMyShot: Screen capture and recording tool.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "OhMyShot",
+      "first_seen_at": "2026-12-09T11:56:46Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-09T11:56:46Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://ohmyshot.org",
+      "identity_evidence_text": "OhMyShot — free, open-source screenshots, recordings, and OCR for Mac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/ohmyshot",
+          "external_id": "ohmyshot",
+          "discovered_at": "2026-12-09T11:55:28Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "oka-unarchiver-d9072de2",
       "name": "Oka Unarchiver",
       "canonical_url": "https://okaapps.com/product/1441507725",
@@ -175673,6 +175699,32 @@
           "source_url": "https://formulae.brew.sh/cask/shadowsocksx-ng-r",
           "external_id": "shadowsocksx-ng-r",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "shadowsocksx-ng2-96f25e54",
+      "name": "ShadowsocksX-NG2",
+      "canonical_url": "https://github.com/shadowsocks/ShadowsocksX-NG",
+      "short_description": "ShadowsocksX-NG2: Tunneling proxy.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "ShadowsocksX-NG2",
+      "first_seen_at": "2026-12-09T11:56:21Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-09T11:56:21Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/shadowsocks/ShadowsocksX-NG",
+      "identity_evidence_text": "GitHub - shadowsocks/ShadowsocksX-NG: Shadowsocks GUI client for mac OS · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/shadowsocksx-ng",
+          "external_id": "shadowsocksx-ng",
+          "discovered_at": "2026-12-09T11:55:28Z"
         }
       ],
       "url_aliases": []
@@ -230528,6 +230580,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/i/Initex/YogaDNS/1.51/Initex.YogaDNS.locale.en-US.yaml",
           "external_id": "Initex.YogaDNS",
           "discovered_at": "2026-11-17T12:17:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "yogurt-1636a8af",
+      "name": "Yogurt",
+      "canonical_url": "https://yogurt.so",
+      "short_description": "Yogurt: Meeting recorder, transcriber and note taker.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Yogurt",
+      "first_seen_at": "2026-12-09T11:56:32Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-09T11:56:32Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://yogurt.so",
+      "identity_evidence_text": "Yogurt · AI meeting notes that stay on your computerClaude DesktopChatGPT desktop with a local pluginCursorGitHub star history",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/yogurt",
+          "external_id": "yogurt",
+          "discovered_at": "2026-12-09T11:55:28Z"
         }
       ],
       "url_aliases": []
