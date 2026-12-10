@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-10T03:24:00.981Z",
+  "exported_at": "2026-12-10T03:33:54.740Z",
   "environment": "production",
-  "publication_revision": 8980,
+  "publication_revision": 8991,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -28978,6 +28978,32 @@
       "url_aliases": []
     },
     {
+      "slug": "capy-7dbdedc0",
+      "name": "Capy",
+      "canonical_url": "https://capy.ai",
+      "short_description": "Capy: Desktop app for coding agents.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Capy",
+      "first_seen_at": "2026-12-10T03:33:13Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-10T03:33:13Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://capy.ai",
+      "identity_evidence_text": "Capy | Agent swarms for your engineering teamAnthropicGeminiOpenAIOpenAIAnthropicOpenAIAnthropicAnthropicOpenAIAnthropicGeminiAnthropicOpenAIAnthropicAnthropicAnthropicOpenAIGeminiAnthropicOpenAIAnthropicAnthropicOpenAIAnthropicGitHub CopilotSuperGrokCodexVercelOpenRouterCloudflareOllamaNeonAmazon BedrockBasetenFireworksTogether AIDeepInfraAnthropicOpenAIGrokGemini",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/capy",
+          "external_id": "capy",
+          "discovered_at": "2026-12-10T03:32:32Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "capybro-7f62570c",
       "name": "CapyBro",
       "canonical_url": "https://capybro.app/en",
@@ -35696,6 +35722,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/b/BasantPandey/CmdWarden/0.10.0/BasantPandey.CmdWarden.locale.en-US.yaml",
           "external_id": "BasantPandey.CmdWarden",
           "discovered_at": "2026-11-17T12:16:25Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "cmdr-dd3c166d",
+      "name": "Cmdr",
+      "canonical_url": "https://getcmdr.com",
+      "short_description": "Cmdr: Two-pane file manager.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Cmdr",
+      "first_seen_at": "2026-12-10T03:33:15Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-10T03:33:15Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://getcmdr.com",
+      "identity_evidence_text": "Cmdr - Finally, a file manager from 2026!",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/cmdr",
+          "external_id": "cmdr",
+          "discovered_at": "2026-12-10T03:32:32Z"
         }
       ],
       "url_aliases": []
@@ -45895,6 +45947,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/m/molenzwiebel/Deceive/1.18.0/molenzwiebel.Deceive.locale.en-US.yaml",
           "external_id": "molenzwiebel.Deceive",
           "discovered_at": "2026-11-17T12:19:02Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "deck-8f010bb5",
+      "name": "Deck",
+      "canonical_url": "https://deckclip.app",
+      "short_description": "Deck: Clipboard manager.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Deck",
+      "first_seen_at": "2026-12-10T03:33:13Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-10T03:33:13Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://deckclip.app",
+      "identity_evidence_text": "Deck — The clipboard manager for Mac power users",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/yuzeguitarist-deck",
+          "external_id": "yuzeguitarist-deck",
+          "discovered_at": "2026-12-10T03:32:32Z"
         }
       ],
       "url_aliases": []
@@ -60575,7 +60653,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-09T11:56:50Z",
+      "last_verified_at": "2026-12-10T03:33:14Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -132564,6 +132642,32 @@
       "url_aliases": []
     },
     {
+      "slug": "osmates-f35d4d04",
+      "name": "OSMates",
+      "canonical_url": "https://osmates.com",
+      "short_description": "OSMates: Virtual machine manager that AI agents can control.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "OSMates",
+      "first_seen_at": "2026-12-10T03:33:13Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-10T03:33:13Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://osmates.com",
+      "identity_evidence_text": "OSMates: Windows 11, Linux, macOS virtual machines for Mac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/osmates",
+          "external_id": "osmates",
+          "discovered_at": "2026-12-10T03:32:32Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "ossn-369aa43d",
       "name": "OSSN",
       "canonical_url": "https://opensource-socialnetwork.org",
@@ -181973,6 +182077,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/s/Snowflake/SnowflakeCLI/3.33.0.0/Snowflake.SnowflakeCLI.locale.en-US.yaml",
           "external_id": "Snowflake.SnowflakeCLI",
           "discovered_at": "2026-11-17T12:19:43Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "snowhush-6cd8c93b",
+      "name": "Snowhush",
+      "canonical_url": "https://snowhush.app",
+      "short_description": "Snowhush: Animated weather effects on the desktop.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Snowhush",
+      "first_seen_at": "2026-12-10T03:33:13Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-10T03:33:13Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://snowhush.app",
+      "identity_evidence_text": "Snowhush · It's snowing on your desktop",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/snowhush",
+          "external_id": "snowhush",
+          "discovered_at": "2026-12-10T03:32:32Z"
         }
       ],
       "url_aliases": []
