@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-11T15:28:35.661Z",
+  "exported_at": "2026-12-11T15:42:06.701Z",
   "environment": "production",
-  "publication_revision": 8994,
+  "publication_revision": 9001,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -60653,7 +60653,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-10T23:26:04Z",
+      "last_verified_at": "2026-12-11T15:41:59Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -81608,6 +81608,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/l/LouisHinchliffe/HardwareMon/18.7.2/LouisHinchliffe.HardwareMon.locale.en-US.yaml",
           "external_id": "LouisHinchliffe.HardwareMon",
           "discovered_at": "2026-11-17T12:17:57Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "hark-3c0df0a2",
+      "name": "Hark",
+      "canonical_url": "https://hark.com/mac",
+      "short_description": "Hark: AI assistant. Software application.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Hark",
+      "first_seen_at": "2026-12-11T15:41:24Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-11T15:41:24Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://hark.com/mac",
+      "identity_evidence_text": "Hark for Mac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/hark",
+          "external_id": "hark",
+          "discovered_at": "2026-12-11T15:40:53Z"
         }
       ],
       "url_aliases": []
@@ -161366,6 +161392,32 @@
       "url_aliases": []
     },
     {
+      "slug": "rclone-ui-14480a79",
+      "name": "Rclone UI",
+      "canonical_url": "https://github.com/rclone/rclone-ui",
+      "short_description": "Rclone UI: GUI for Rclone.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Rclone UI",
+      "first_seen_at": "2026-12-11T15:41:26Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-11T15:41:26Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/rclone/rclone-ui",
+      "identity_evidence_text": "GitHub - rclone/rclone-ui: The cross-platform GUI for rclone & S3. · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/rclone-ui",
+          "external_id": "rclone-ui",
+          "discovered_at": "2026-12-11T15:40:53Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "rcloneview-1dcc4596",
       "name": "RcloneView",
       "canonical_url": "https://rcloneview.com",
@@ -195255,6 +195307,32 @@
           "source_url": "https://formulae.brew.sh/cask/tex-live-utility",
           "external_id": "tex-live-utility",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "texshop-b275b9ee",
+      "name": "TeXShop",
+      "canonical_url": "https://texshop.app",
+      "short_description": "TeXShop: LaTeX and TeX editor and previewer.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "TeXShop",
+      "first_seen_at": "2026-12-11T15:41:26Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-11T15:41:26Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://texshop.app",
+      "identity_evidence_text": "TeXShop — A native macOS app for editing TeX documents",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/texshop",
+          "external_id": "texshop",
+          "discovered_at": "2026-12-11T15:40:53Z"
         }
       ],
       "url_aliases": []
