@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-11T18:03:13.843Z",
+  "exported_at": "2026-12-11T18:43:26.605Z",
   "environment": "production",
-  "publication_revision": 9001,
+  "publication_revision": 9005,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -87272,7 +87272,7 @@
       "search_aliases": "INGInious",
       "first_seen_at": "2026-11-16T10:05:13Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-10T17:19:33Z",
+      "last_verified_at": "2026-12-11T18:42:46Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://inginious.org/?lang=en",
       "identity_evidence_text": "Your online Teaching Assistant | INGInious",
@@ -137301,7 +137301,7 @@
       "search_aliases": "OpenOLAT",
       "first_seen_at": "2026-11-16T10:02:00Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-10T17:19:36Z",
+      "last_verified_at": "2026-12-11T18:42:48Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://openolat.com/?lang=en",
       "identity_evidence_text": "OpenOlat – Infinite learning",
@@ -143122,6 +143122,32 @@
           "source_url": "https://formulae.brew.sh/cask/pagico",
           "external_id": "pagico",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "pagure-c5223d2b",
+      "name": "Pagure",
+      "canonical_url": "https://forge.fedoraproject.org/apps/pagure",
+      "short_description": "Pagure: Lightweight, powerful, and flexible git-centric forge with features laying the foundation for federated and decentralized development.",
+      "category_slug": "web-apps",
+      "audience": "Self-hosted software users",
+      "search_aliases": "Pagure",
+      "first_seen_at": "2026-12-11T18:42:44Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-11T18:42:44Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://forge.fedoraproject.org/apps/pagure",
+      "identity_evidence_text": "apps/pagure: A git centered forge - Fedora Forge",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Awesome-Selfhosted (CC-BY-SA-3.0)",
+          "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "external_id": "c5223d2b989ac81f64a78ceb880b0fddc228f79734e8ae76bd7b5b74b27b1496",
+          "discovered_at": "2026-12-11T18:42:27Z"
         }
       ],
       "url_aliases": []
