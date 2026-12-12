@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-12T09:50:17.258Z",
+  "exported_at": "2026-12-12T09:54:16.612Z",
   "environment": "production",
-  "publication_revision": 9005,
+  "publication_revision": 9016,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -33294,6 +33294,32 @@
       "url_aliases": []
     },
     {
+      "slug": "claude-duet-0336c229",
+      "name": "Claude Duet",
+      "canonical_url": "https://claude.com/product/claude-duet",
+      "short_description": "Claude Duet: Anthropic's AI agent desktop app.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Claude Duet",
+      "first_seen_at": "2026-12-12T09:53:38Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-12T09:53:38Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://claude.com/product/claude-duet",
+      "identity_evidence_text": "Claude Duet | Proactive AI agent for work",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/claude-duet",
+          "external_id": "claude-duet",
+          "discovered_at": "2026-12-12T09:53:10Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "claude-primer-a4894ddd",
       "name": "Claude Primer",
       "canonical_url": "https://github.com/aiconnai/primer",
@@ -60653,7 +60679,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-11T15:41:59Z",
+      "last_verified_at": "2026-12-12T09:53:39Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -90755,6 +90781,32 @@
       "url_aliases": []
     },
     {
+      "slug": "interviewman-35cf9fa9",
+      "name": "InterviewMan",
+      "canonical_url": "https://interviewman.com",
+      "short_description": "InterviewMan: AI interview assistant.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "InterviewMan",
+      "first_seen_at": "2026-12-12T09:53:38Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-12T09:53:38Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://interviewman.com",
+      "identity_evidence_text": "InterviewMan - Real-Time AI Help for Job Interviews",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/interviewman",
+          "external_id": "interviewman",
+          "discovered_at": "2026-12-12T09:53:10Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "intiface-central-8896de55",
       "name": "Intiface Central",
       "canonical_url": "https://github.com/intiface/intiface-central",
@@ -101275,6 +101327,32 @@
           "source_url": "https://formulae.brew.sh/cask/lattice",
           "external_id": "lattice",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "lattice-5394a1f9",
+      "name": "Lattice",
+      "canonical_url": "https://lattice-writer.github.io/lattice",
+      "short_description": "Lattice: LaTeX editor.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Lattice",
+      "first_seen_at": "2026-12-12T09:53:39Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-12T09:53:39Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://lattice-writer.github.io/lattice",
+      "identity_evidence_text": "Lattice — A workspace for your research",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/lattice",
+          "external_id": "lattice",
+          "discovered_at": "2026-12-12T09:53:10Z"
         }
       ],
       "url_aliases": []
@@ -141770,6 +141848,32 @@
           "source_url": "https://formulae.brew.sh/cask/pdf-over",
           "external_id": "pdf-over",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "pdf-over-5f82d7c8",
+      "name": "PDF-Over",
+      "canonical_url": "https://technology.a-sit.at/en/software/pdf-over",
+      "short_description": "PDF-Over: Digitally sign PDFs with the Austrian Buergerkarte or ID Austria.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "PDF-Over",
+      "first_seen_at": "2026-12-12T09:53:40Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-12T09:53:40Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://technology.a-sit.at/en/software/pdf-over",
+      "identity_evidence_text": "PDF-Over · A-SIT Technology",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/pdf-over",
+          "external_id": "pdf-over",
+          "discovered_at": "2026-12-12T09:53:10Z"
         }
       ],
       "url_aliases": []
@@ -221810,6 +221914,32 @@
           "source_url": "https://formulae.brew.sh/cask/website-watchman",
           "external_id": "website-watchman",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "webspace-ceccf81f",
+      "name": "Webspace",
+      "canonical_url": "https://github.com/theoden8/webspace_app",
+      "short_description": "Webspace: Site-specific browser for web apps.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Webspace",
+      "first_seen_at": "2026-12-12T09:53:38Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-12T09:53:38Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/theoden8/webspace_app",
+      "identity_evidence_text": "GitHub - theoden8/webspace_app: Your favorite web apps, now on your phone. · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/webspace",
+          "external_id": "webspace",
+          "discovered_at": "2026-12-12T09:53:10Z"
         }
       ],
       "url_aliases": []
