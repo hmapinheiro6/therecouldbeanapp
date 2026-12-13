@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-13T21:59:57.948Z",
+  "exported_at": "2026-12-13T22:10:38.796Z",
   "environment": "production",
-  "publication_revision": 9029,
+  "publication_revision": 9036,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -60679,7 +60679,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-13T04:51:38Z",
+      "last_verified_at": "2026-12-13T22:10:21Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -99278,6 +99278,32 @@
       "url_aliases": []
     },
     {
+      "slug": "kubetail-a45def02",
+      "name": "Kubetail",
+      "canonical_url": "https://kubetail.com",
+      "short_description": "Kubetail: AI-first monitoring and troubleshooting app for Kubernetes.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Kubetail",
+      "first_seen_at": "2026-12-13T22:10:17Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-13T22:10:17Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://kubetail.com",
+      "identity_evidence_text": "KubetailGitHubDiscordGitHubGitHubDiscordSlackXYouTube",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/kubetail-app",
+          "external_id": "kubetail-app",
+          "discovered_at": "2026-12-13T22:08:54Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "kubetail-cli-7c5cbe9a",
       "name": "Kubetail CLI",
       "canonical_url": "https://github.com/kubetail-org/kubetail",
@@ -106613,6 +106639,32 @@
           "source_url": "https://formulae.brew.sh/cask/loom",
           "external_id": "loom",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "loomfy-0579b8e3",
+      "name": "Loomfy",
+      "canonical_url": "https://loomfy.ai",
+      "short_description": "Loomfy: On-device meeting transcription and AI summaries.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Loomfy",
+      "first_seen_at": "2026-12-13T22:09:53Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-13T22:09:53Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://loomfy.ai",
+      "identity_evidence_text": "Loomfy: AI transcription for meetings, interviews and podcasts",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/loomfy",
+          "external_id": "loomfy",
+          "discovered_at": "2026-12-13T22:08:54Z"
         }
       ],
       "url_aliases": []
@@ -182337,6 +182389,32 @@
           "source_url": "https://formulae.brew.sh/cask/snowhush",
           "external_id": "snowhush",
           "discovered_at": "2026-12-10T03:32:32Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "snug-c67bc351",
+      "name": "Snug",
+      "canonical_url": "https://github.com/zephyr4123/snug",
+      "short_description": "Snug: Virtual display manager for remote desktop from phones and tablets.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Snug",
+      "first_seen_at": "2026-12-13T22:10:10Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-13T22:10:10Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/zephyr4123/snug",
+      "identity_evidence_text": "GitHub - zephyr4123/snug: 让远程 Mac 在任意设备上获得原生级体验。支持 UU远程、CrossDesk、连连控、RustDesk（自建服务器）、ToDesk 与向日葵（官方适配版）：每台设备专属屏幕，画面铺满无黑边；触摸、桌面两种模式；原生触屏手势，App 资源库。Make your remote Mac native on any device. Works with UU Remote, CrossDesk, AskLink, RustDesk (self-hosted), ToDesk and Sunlogin (official port): a screen per device, touch and desktop modes, native gestures and an App Library. · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/snug",
+          "external_id": "snug",
+          "discovered_at": "2026-12-13T22:08:54Z"
         }
       ],
       "url_aliases": []
