@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-13T04:45:31.305Z",
+  "exported_at": "2026-12-13T04:52:18.221Z",
   "environment": "production",
-  "publication_revision": 9018,
+  "publication_revision": 9021,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -60679,7 +60679,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-12T09:53:39Z",
+      "last_verified_at": "2026-12-13T04:51:38Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -195099,6 +195099,32 @@
           "source_url": "https://formulae.brew.sh/cask/taskexplorer",
           "external_id": "taskexplorer",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "taskpaper-999b7da9",
+      "name": "TaskPaper",
+      "canonical_url": "https://hogbaysoftware.com/taskpaper",
+      "short_description": "TaskPaper: App to make lists and help with organisation.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "TaskPaper",
+      "first_seen_at": "2026-12-13T04:51:39Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-13T04:51:39Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://hogbaysoftware.com/taskpaper",
+      "identity_evidence_text": "TaskPaper: Plain text to-do lists for Mac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/taskpaper",
+          "external_id": "taskpaper",
+          "discovered_at": "2026-12-13T04:51:04Z"
         }
       ],
       "url_aliases": []
