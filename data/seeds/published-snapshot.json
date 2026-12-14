@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-14T14:36:03.795Z",
+  "exported_at": "2026-12-14T14:50:58.403Z",
   "environment": "production",
-  "publication_revision": 9036,
+  "publication_revision": 9043,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -45458,6 +45458,32 @@
       "url_aliases": []
     },
     {
+      "slug": "dawn-e4473a72",
+      "name": "Dawn",
+      "canonical_url": "https://dawn.gg",
+      "short_description": "Dawn: Minecraft launcher and client.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Dawn",
+      "first_seen_at": "2026-12-14T14:50:12Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-14T14:50:12Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://dawn.gg",
+      "identity_evidence_text": "Dawn: Free Minecraft Client for Java & Bedrock",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/dawn",
+          "external_id": "dawn",
+          "discovered_at": "2026-12-14T14:49:30Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "dayflow-3efa0943",
       "name": "Dayflow",
       "canonical_url": "https://github.com/JerryZLiu/Dayflow",
@@ -59128,6 +59154,32 @@
       "url_aliases": []
     },
     {
+      "slug": "enviouswispr-14e5c5d4",
+      "name": "EnviousWispr",
+      "canonical_url": "https://enviouswispr.com",
+      "short_description": "EnviousWispr: On-device voice dictation and meeting notes.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "EnviousWispr",
+      "first_seen_at": "2026-12-14T14:50:12Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-14T14:50:12Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://enviouswispr.com",
+      "identity_evidence_text": "EnviousWispr: Free Private AI Dictation for macOS",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/enviouswispr",
+          "external_id": "enviouswispr",
+          "discovered_at": "2026-12-14T14:49:30Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "envoy-6528514b",
       "name": "Envoy",
       "canonical_url": "https://github.com/LXBStudioLLC/envoy",
@@ -60679,7 +60731,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-13T22:10:21Z",
+      "last_verified_at": "2026-12-14T14:50:13Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -159593,6 +159645,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/s/sagami121/RPPtoOBJECT/1.0beta3/sagami121.RPPtoOBJECT.locale.en-US.yaml",
           "external_id": "sagami121.RPPtoOBJECT",
           "discovered_at": "2026-11-17T12:19:50Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "rscode-3a56a366",
+      "name": "RSCode",
+      "canonical_url": "https://rscode.app",
+      "short_description": "RSCode: Code editor.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "RSCode",
+      "first_seen_at": "2026-12-14T14:50:13Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-14T14:50:13Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://rscode.app",
+      "identity_evidence_text": "RSCode: Visual Studio Code, rebuilt in Rust",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/rscode",
+          "external_id": "rscode",
+          "discovered_at": "2026-12-14T14:49:30Z"
         }
       ],
       "url_aliases": []
