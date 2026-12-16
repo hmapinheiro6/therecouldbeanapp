@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-16T21:19:08.044Z",
+  "exported_at": "2026-12-16T21:23:27.541Z",
   "environment": "production",
-  "publication_revision": 9062,
+  "publication_revision": 9067,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -16844,6 +16844,32 @@
           "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
           "external_id": "0bc881ec05840e2d8b1146106d6103c0e89c062e963560925761955a1e613405",
           "discovered_at": "2026-11-16T10:00:00Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "backglow-ed533443",
+      "name": "Backglow",
+      "canonical_url": "https://backglow.app",
+      "short_description": "Backglow: Menu bar app to control the glowing logo on the MacBook Pro.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Backglow",
+      "first_seen_at": "2026-12-16T21:22:34Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-16T21:22:34Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://backglow.app",
+      "identity_evidence_text": "Backglow: control the glowing Apple logo on your MacBook Pro",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/backglow",
+          "external_id": "backglow",
+          "discovered_at": "2026-12-16T21:21:47Z"
         }
       ],
       "url_aliases": []
@@ -57126,6 +57152,32 @@
       "url_aliases": []
     },
     {
+      "slug": "editroom-b07555ee",
+      "name": "Editroom",
+      "canonical_url": "https://robbietilton.com/editroom",
+      "short_description": "Editroom: Video editor.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Editroom",
+      "first_seen_at": "2026-12-16T21:22:34Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-16T21:22:34Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://robbietilton.com/editroom",
+      "identity_evidence_text": "Editroom – Fast and powerful video editing for Mac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/editroom",
+          "external_id": "editroom",
+          "discovered_at": "2026-12-16T21:21:47Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "edrawmax-c9f07b25",
       "name": "EdrawMax",
       "canonical_url": "https://edrawsoft.com",
@@ -60757,7 +60809,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-16T08:48:41Z",
+      "last_verified_at": "2026-12-16T21:22:35Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
