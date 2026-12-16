@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-16T08:52:51.605Z",
+  "exported_at": "2026-12-16T13:46:46.195Z",
   "environment": "production",
-  "publication_revision": 9059,
+  "publication_revision": 9062,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -137613,7 +137613,7 @@
       "search_aliases": "OpenOLAT",
       "first_seen_at": "2026-11-16T10:02:00Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-15T22:11:12Z",
+      "last_verified_at": "2026-12-16T13:46:14Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://openolat.com/?lang=en",
       "identity_evidence_text": "OpenOlat – Infinite learning",
@@ -239756,6 +239756,32 @@
           "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
           "external_id": "9e9ffef2d1c1b290719fbb1250e32304b1d17e42f75f6a03f4932e5cd314f67c",
           "discovered_at": "2026-11-16T10:00:00Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "dayglance-9e5b4373",
+      "name": "dayGLANCE",
+      "canonical_url": "https://glance-apps.com/apps/dayglance",
+      "short_description": "dayGLANCE: Day planner with drag-and-drop time blocking, inbox, recurring tasks, habits, routines, goals, projects and Pomodoro focus mode, plus iCal and CalDAV calendar sync. Data stays in the browser, with optional WebDAV or GLANCEvault sync.",
+      "category_slug": "web-apps",
+      "audience": "Self-hosted software users",
+      "search_aliases": "dayGLANCE",
+      "first_seen_at": "2026-12-16T13:46:09Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-16T13:46:09Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://glance-apps.com/apps/dayglance",
+      "identity_evidence_text": "dayGLANCE · GLANCE Apps",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Awesome-Selfhosted (CC-BY-SA-3.0)",
+          "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "external_id": "9e5b4373aee114942be5c9ae1d689a1bf7e859a7582f20d1ee172f7648055060",
+          "discovered_at": "2026-12-16T13:45:50Z"
         }
       ],
       "url_aliases": []
