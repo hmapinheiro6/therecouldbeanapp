@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-16T08:46:43.969Z",
+  "exported_at": "2026-12-16T08:50:15.311Z",
   "environment": "production",
-  "publication_revision": 9052,
+  "publication_revision": 9059,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -14374,6 +14374,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/e/EnvBox/Aura/0.3.17/EnvBox.Aura.locale.en-US.yaml",
           "external_id": "EnvBox.Aura",
           "discovered_at": "2026-11-17T12:17:07Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "auracle-for-x-series-6036b82b",
+      "name": "Auracle for X-Series",
+      "canonical_url": "https://iconnectivity.com/auracle-x-series",
+      "short_description": "Auracle for X-Series: Control iConnectivity Audio Devices.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Auracle for X-Series",
+      "first_seen_at": "2026-12-16T08:48:40Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-16T08:48:40Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://iconnectivity.com/auracle-x-series",
+      "identity_evidence_text": "Auracle X — iConnectivity",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/auracle-x",
+          "external_id": "auracle-x",
+          "discovered_at": "2026-12-16T08:47:28Z"
         }
       ],
       "url_aliases": []
@@ -60731,7 +60757,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-15T14:22:27Z",
+      "last_verified_at": "2026-12-16T08:48:41Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -96432,6 +96458,32 @@
           "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
           "external_id": "02c136fed3ac4e98ab9de8f01ea6cae74e8b60494e86d12aceadc77b8ee89265",
           "discovered_at": "2026-11-16T10:00:00Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "kettu-419306e5",
+      "name": "Kettu",
+      "canonical_url": "https://kettu.sh",
+      "short_description": "Kettu: Workspace for running multiple coding agents side by side.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Kettu",
+      "first_seen_at": "2026-12-16T08:48:04Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-16T08:48:04Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://kettu.sh",
+      "identity_evidence_text": "Kettu · Beauty is productivity",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/kettu",
+          "external_id": "kettu",
+          "discovered_at": "2026-12-16T08:47:28Z"
         }
       ],
       "url_aliases": []
@@ -194943,6 +194995,32 @@
           "source_url": "https://tally.so",
           "external_id": "https://tally.so",
           "discovered_at": "2026-11-15T20:19:55Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "tallyarbiter-2934b09d",
+      "name": "TallyArbiter",
+      "canonical_url": "https://tallyarbiter.com",
+      "short_description": "TallyArbiter: Camera tally light system.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "TallyArbiter",
+      "first_seen_at": "2026-12-16T08:48:17Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-16T08:48:17Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://tallyarbiter.com",
+      "identity_evidence_text": "Tally Arbiter — Open source tally lights for any camera, any switcherHow Tally Arbiter resolves tally states",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/tally-arbiter",
+          "external_id": "tally-arbiter",
+          "discovered_at": "2026-12-16T08:47:28Z"
         }
       ],
       "url_aliases": []
