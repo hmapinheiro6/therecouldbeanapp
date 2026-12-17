@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-17T06:42:39.644Z",
+  "exported_at": "2026-12-17T08:54:52.943Z",
   "environment": "production",
-  "publication_revision": 9074,
+  "publication_revision": 9078,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -87428,7 +87428,7 @@
       "search_aliases": "INGInious",
       "first_seen_at": "2026-11-16T10:05:13Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-15T22:11:09Z",
+      "last_verified_at": "2026-12-17T08:54:22Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://inginious.org/?lang=en",
       "identity_evidence_text": "Your online Teaching Assistant | INGInious",
@@ -94638,6 +94638,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/c/CodecGuide/K-LiteCodecPack/Mega/20.2.0/CodecGuide.K-LiteCodecPack.Mega.locale.en-US.yaml",
           "external_id": "CodecGuide.K-LiteCodecPack.Mega",
           "discovered_at": "2026-11-17T12:16:41Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "k7-c8ba44c8",
+      "name": "K7",
+      "canonical_url": "https://github.com/kaybi-gh/K7",
+      "short_description": "K7: Media server for movies, series, and music. Offers server-to-server federation, opt-in social features (reviews, history, lists), admin-defined defaults with user overrides, and native PostgreSQL and OIDC support.",
+      "category_slug": "web-apps",
+      "audience": "Self-hosted software users",
+      "search_aliases": "K7",
+      "first_seen_at": "2026-12-17T08:54:20Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-17T08:54:20Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/kaybi-gh/K7",
+      "identity_evidence_text": "GitHub - kaybi-gh/K7: K7 is a self-hosted media server for movies, series and music, with built-in discovery, requests and federation. · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Awesome-Selfhosted (CC-BY-SA-3.0)",
+          "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "external_id": "c8ba44c879dcdc2798620f23093d91fb4d763005f6e520312afc359de8577894",
+          "discovered_at": "2026-12-17T08:54:08Z"
         }
       ],
       "url_aliases": []
@@ -137717,7 +137743,7 @@
       "search_aliases": "OpenOLAT",
       "first_seen_at": "2026-11-16T10:02:00Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-16T13:46:14Z",
+      "last_verified_at": "2026-12-17T08:54:23Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://openolat.com/?lang=en",
       "identity_evidence_text": "OpenOlat – Infinite learning",
