@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-17T13:33:49.162Z",
+  "exported_at": "2026-12-17T13:42:29.796Z",
   "environment": "production",
-  "publication_revision": 9078,
+  "publication_revision": 9081,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -60809,7 +60809,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-17T06:30:13Z",
+      "last_verified_at": "2026-12-17T13:41:51Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -209965,6 +209965,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/m/Microsoft/Sysinternals/VMMap/3.4/Microsoft.Sysinternals.VMMap.locale.en-US.yaml",
           "external_id": "Microsoft.Sysinternals.VMMap",
           "discovered_at": "2026-11-17T12:18:11Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "vmpal-b7a12e98",
+      "name": "VMPal",
+      "canonical_url": "https://vmpal.com",
+      "short_description": "VMPal: Virtual machine manager.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "VMPal",
+      "first_seen_at": "2026-12-17T13:41:50Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-17T13:41:50Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://vmpal.com",
+      "identity_evidence_text": "VMPal | Virtual Machines for Apple Silicon and AI Agents",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/vmpal",
+          "external_id": "vmpal",
+          "discovered_at": "2026-12-17T13:41:19Z"
         }
       ],
       "url_aliases": []
