@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-18T22:16:18.222Z",
+  "exported_at": "2026-12-18T22:24:20.096Z",
   "environment": "production",
-  "publication_revision": 9085,
+  "publication_revision": 9088,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -60809,7 +60809,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-18T13:17:14Z",
+      "last_verified_at": "2026-12-18T22:23:29Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -161777,6 +161777,32 @@
           "source_url": "https://formulae.brew.sh/cask/raycast",
           "external_id": "raycast",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "raycast-agents-87f9243c",
+      "name": "Raycast Agents",
+      "canonical_url": "https://raycast.com/agents",
+      "short_description": "Raycast Agents: Client for AI coding agents.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Raycast Agents",
+      "first_seen_at": "2026-12-18T22:23:29Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-18T22:23:29Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://raycast.com/agents",
+      "identity_evidence_text": "Raycast Agents",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/raycast-agents",
+          "external_id": "raycast-agents",
+          "discovered_at": "2026-12-18T22:22:49Z"
         }
       ],
       "url_aliases": []
