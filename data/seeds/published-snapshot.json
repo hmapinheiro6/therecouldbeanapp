@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-19T05:47:51.052Z",
+  "exported_at": "2026-12-19T08:38:48.682Z",
   "environment": "production",
-  "publication_revision": 9091,
+  "publication_revision": 9095,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -50335,6 +50335,32 @@
       "url_aliases": []
     },
     {
+      "slug": "discuss-eece88f7",
+      "name": "Discuss",
+      "canonical_url": "https://karthikeyankc.github.io/discuss",
+      "short_description": "Discuss: Ultra-lightweight, fast, and flexible SQLite commenting system with a customizable widget, headless mode, full moderation dashboard, spam controls, multi-site support, import/export, and plugins (alternative to Disqus, giscus, Isso, Remark42).",
+      "category_slug": "web-apps",
+      "audience": "Self-hosted software users",
+      "search_aliases": "Discuss",
+      "first_seen_at": "2026-12-19T08:38:05Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-19T08:38:05Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://karthikeyankc.github.io/discuss",
+      "identity_evidence_text": "Discuss Comment System | Ultra-lightweight and fast self-hosted comments",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Awesome-Selfhosted (CC-BY-SA-3.0)",
+          "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "external_id": "eece88f72b43e74f0ad9efb1d2b3417e6021ea7dbfefe13f389d3cce2a45eb5a",
+          "discovered_at": "2026-12-19T08:37:47Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "disk-diet-3525eee5",
       "name": "Disk Diet",
       "canonical_url": "https://tunabellysoftware.com/disk_diet",
@@ -87428,7 +87454,7 @@
       "search_aliases": "INGInious",
       "first_seen_at": "2026-11-16T10:05:13Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-17T08:54:22Z",
+      "last_verified_at": "2026-12-19T08:38:05Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://inginious.org/?lang=en",
       "identity_evidence_text": "Your online Teaching Assistant | INGInious",
@@ -137769,7 +137795,7 @@
       "search_aliases": "OpenOLAT",
       "first_seen_at": "2026-11-16T10:02:00Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-18T08:50:07Z",
+      "last_verified_at": "2026-12-19T08:38:09Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://openolat.com/?lang=en",
       "identity_evidence_text": "OpenOlat – Infinite learning",
