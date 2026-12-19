@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-19T21:33:54.344Z",
+  "exported_at": "2026-12-19T21:39:44.453Z",
   "environment": "production",
-  "publication_revision": 9098,
+  "publication_revision": 9101,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -60861,7 +60861,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-19T12:42:48Z",
+      "last_verified_at": "2026-12-19T21:38:46Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -188551,6 +188551,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/n/Niko1221/Strata/0.2.15/Niko1221.Strata.locale.en-US.yaml",
           "external_id": "Niko1221.Strata",
           "discovered_at": "2026-11-17T12:19:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "strata-files-5ee7f710",
+      "name": "Strata Files",
+      "canonical_url": "https://stratafiles.app",
+      "short_description": "Strata Files: Dual-pane file manager.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Strata Files",
+      "first_seen_at": "2026-12-19T21:38:45Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-19T21:38:45Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://stratafiles.app",
+      "identity_evidence_text": "Strata Files: the fast Finder alternative for Mac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/strata-files",
+          "external_id": "strata-files",
+          "discovered_at": "2026-12-19T21:38:15Z"
         }
       ],
       "url_aliases": []
