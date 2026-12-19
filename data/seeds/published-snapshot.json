@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-19T05:32:06.060Z",
+  "exported_at": "2026-12-19T05:41:27.099Z",
   "environment": "production",
-  "publication_revision": 9088,
+  "publication_revision": 9091,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -60809,7 +60809,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-18T22:23:29Z",
+      "last_verified_at": "2026-12-19T05:40:44Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -121761,6 +121761,32 @@
           "source_url": "https://formulae.brew.sh/cask/msgfiler",
           "external_id": "msgfiler",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "msty-handy-c981320d",
+      "name": "Msty Handy",
+      "canonical_url": "https://handy.msty.ai",
+      "short_description": "Msty Handy: Collection of offline utilities.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Msty Handy",
+      "first_seen_at": "2026-12-19T05:40:43Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-19T05:40:43Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://handy.msty.ai",
+      "identity_evidence_text": "Msty Handy — One Beautiful Offline App for Mac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/msty-handy",
+          "external_id": "msty-handy",
+          "discovered_at": "2026-12-19T05:40:15Z"
         }
       ],
       "url_aliases": []
