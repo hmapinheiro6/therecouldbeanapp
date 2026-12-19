@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-19T12:36:15.039Z",
+  "exported_at": "2026-12-19T12:43:34.836Z",
   "environment": "production",
-  "publication_revision": 9095,
+  "publication_revision": 9098,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -30980,6 +30980,32 @@
       "url_aliases": []
     },
     {
+      "slug": "chatcut-47146bb3",
+      "name": "ChatCut",
+      "canonical_url": "https://chatcut.io",
+      "short_description": "ChatCut: Video editor controlled through chat.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "ChatCut",
+      "first_seen_at": "2026-12-19T12:42:48Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-19T12:42:48Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://chatcut.io",
+      "identity_evidence_text": "ChatCut · AI Video Editor | Edit Videos with Prompts",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/chatcut",
+          "external_id": "chatcut",
+          "discovered_at": "2026-12-19T12:42:19Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "chatgpt-516c22c5",
       "name": "ChatGPT",
       "canonical_url": "https://chatgpt.com",
@@ -60835,7 +60861,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-19T05:40:44Z",
+      "last_verified_at": "2026-12-19T12:42:48Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
