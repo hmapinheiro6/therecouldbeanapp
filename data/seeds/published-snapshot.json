@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-20T21:49:54.888Z",
+  "exported_at": "2026-12-20T21:55:27.655Z",
   "environment": "production",
-  "publication_revision": 9117,
+  "publication_revision": 9121,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -147261,6 +147261,32 @@
       "url_aliases": []
     },
     {
+      "slug": "phosphene-97c1dd10",
+      "name": "Phosphene",
+      "canonical_url": "https://phosphene.video",
+      "short_description": "Phosphene: AI video, image, speech and music generator.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Phosphene",
+      "first_seen_at": "2026-12-20T21:54:43Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-20T21:54:43Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://phosphene.video",
+      "identity_evidence_text": "Phosphene · Free AI video with sound, on your Mac. Offline.",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/mrbizarro-phosphene",
+          "external_id": "mrbizarro-phosphene",
+          "discovered_at": "2026-12-20T21:53:47Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "photocraft-00aaab04",
       "name": "PhotoCraft",
       "canonical_url": "https://getartcraft.com/apps/photocraft",
@@ -180907,6 +180933,32 @@
           "source_url": "https://formulae.brew.sh/cask/slidepilot",
           "external_id": "slidepilot",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "slidepilot-2a517e47",
+      "name": "SlidePilot",
+      "canonical_url": "https://slidepilotapp.com",
+      "short_description": "SlidePilot: PDF presentation tool.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "SlidePilot",
+      "first_seen_at": "2026-12-20T21:54:32Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-20T21:54:32Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://slidepilotapp.com",
+      "identity_evidence_text": "SlidePilot: PDF presenter for Mac, iPad and iPhone",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/slidepilot",
+          "external_id": "slidepilot",
+          "discovered_at": "2026-12-20T21:53:47Z"
         }
       ],
       "url_aliases": []
