@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-20T05:22:49.846Z",
+  "exported_at": "2026-12-20T05:35:21.167Z",
   "environment": "production",
-  "publication_revision": 9101,
+  "publication_revision": 9108,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -44756,6 +44756,32 @@
       "url_aliases": []
     },
     {
+      "slug": "darkline-48e99991",
+      "name": "Darkline",
+      "canonical_url": "https://anoma.ly/darkline",
+      "short_description": "Darkline: PDF reader and editor.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Darkline",
+      "first_seen_at": "2026-12-20T05:34:32Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-20T05:34:32Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://anoma.ly/darkline",
+      "identity_evidence_text": "Darkline: free, open source PDF viewer and editor",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/darkline",
+          "external_id": "darkline",
+          "discovered_at": "2026-12-20T05:33:48Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "darshan-player-1bc58ff4",
       "name": "Darshan Player",
       "canonical_url": "https://github.com/Ujjwal-08/DarshanPlayer",
@@ -60861,7 +60887,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-19T21:38:46Z",
+      "last_verified_at": "2026-12-20T05:34:33Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -144687,6 +144713,32 @@
       "url_aliases": []
     },
     {
+      "slug": "parallel-code-8d212c34",
+      "name": "Parallel Code",
+      "canonical_url": "https://parallelcode.app",
+      "short_description": "Parallel Code: Workspace for running coding agents in parallel git worktrees.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Parallel Code",
+      "first_seen_at": "2026-12-20T05:34:33Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-20T05:34:33Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://parallelcode.app",
+      "identity_evidence_text": "Parallel Code: Run Claude Code, Codex and More Side by Side",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/parallel-code",
+          "external_id": "parallel-code",
+          "discovered_at": "2026-12-20T05:33:48Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "pareto-security-4dc4494a",
       "name": "Pareto Security",
       "canonical_url": "https://paretosecurity.com",
@@ -145644,6 +145696,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/s/SSBC/Patchwork/3.18.1/SSBC.Patchwork.locale.en-US.yaml",
           "external_id": "SSBC.Patchwork",
           "discovered_at": "2026-11-17T12:19:38Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "patchy-69a00659",
+      "name": "Patchy",
+      "canonical_url": "https://github.com/SethRobinson/Patchy",
+      "short_description": "Patchy: Layered image editor.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Patchy",
+      "first_seen_at": "2026-12-20T05:34:32Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-20T05:34:32Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/SethRobinson/Patchy",
+      "identity_evidence_text": "GitHub - SethRobinson/Patchy: Open-source image editor focused on PSD compatibility and workflows familiar to Adobe Photoshop users. · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/patchy",
+          "external_id": "patchy",
+          "discovered_at": "2026-12-20T05:33:48Z"
         }
       ],
       "url_aliases": []
