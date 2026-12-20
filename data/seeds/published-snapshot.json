@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-20T12:42:04.175Z",
+  "exported_at": "2026-12-20T12:49:29.155Z",
   "environment": "production",
-  "publication_revision": 9110,
+  "publication_revision": 9117,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -53489,6 +53489,32 @@
       "url_aliases": []
     },
     {
+      "slug": "drivecraft-68f941e7",
+      "name": "DriveCraft",
+      "canonical_url": "https://drivecraft.fabrizioballiano.com",
+      "short_description": "DriveCraft: Sync client for OneDrive, Dropbox, Box and other cloud storage services.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "DriveCraft",
+      "first_seen_at": "2026-12-20T12:48:29Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-20T12:48:29Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://drivecraft.fabrizioballiano.com",
+      "identity_evidence_text": "DriveCraft: replace the official apps of OneDrive, Google Drive, Dropbox, and more",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/drivecraft",
+          "external_id": "drivecraft",
+          "discovered_at": "2026-12-20T12:47:47Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "drivedx-a92a5c12",
       "name": "DriveDX",
       "canonical_url": "https://binaryfruit.com/drivedx",
@@ -60887,7 +60913,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-20T05:34:33Z",
+      "last_verified_at": "2026-12-20T12:48:30Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -196040,6 +196066,32 @@
       "url_aliases": []
     },
     {
+      "slug": "tauon-b85e8942",
+      "name": "Tauon",
+      "canonical_url": "https://tauonmusicbox.rocks",
+      "short_description": "Tauon: Music player.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Tauon",
+      "first_seen_at": "2026-12-20T12:48:30Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-20T12:48:30Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://tauonmusicbox.rocks",
+      "identity_evidence_text": "Tauon - Your music player from another galaxy",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/tauon",
+          "external_id": "tauon",
+          "discovered_at": "2026-12-20T12:47:47Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "tauritavern-e805fcc3",
       "name": "TauriTavern",
       "canonical_url": "https://tauritavern.github.io",
@@ -231100,6 +231152,32 @@
           "source_url": "https://formulae.brew.sh/cask/yaak",
           "external_id": "yaak",
           "discovered_at": "2026-11-29T20:49:43Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "yab-b15e5043",
+      "name": "Yab",
+      "canonical_url": "https://yetanotherbrowser.com",
+      "short_description": "Yab: Web browser with built-in AI agents.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Yab Yet Another Browser",
+      "first_seen_at": "2026-12-20T12:48:29Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-20T12:48:29Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://yetanotherbrowser.com",
+      "identity_evidence_text": "Yab, Yet Another Browser: a free Mac browser like Arc, with AI",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/yab",
+          "external_id": "yab",
+          "discovered_at": "2026-12-20T12:47:47Z"
         }
       ],
       "url_aliases": []
