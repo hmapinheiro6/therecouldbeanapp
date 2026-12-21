@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-21T05:58:47.381Z",
+  "exported_at": "2026-12-21T06:11:58.199Z",
   "environment": "production",
-  "publication_revision": 9121,
+  "publication_revision": 9130,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -13724,6 +13724,32 @@
           "source_url": "https://formulae.brew.sh/cask/atoll",
           "external_id": "atoll",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "atomic-chat-45018106",
+      "name": "Atomic Chat",
+      "canonical_url": "https://atomic.chat",
+      "short_description": "Atomic Chat: Chat client and local inference server for large language models.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Atomic Chat",
+      "first_seen_at": "2026-12-21T06:10:55Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-21T06:10:55Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://atomic.chat",
+      "identity_evidence_text": "Atomic Chat: Free Local AI Chat for Mac, Windows & iPhoneCopy install commandCopied",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/atomic-chat",
+          "external_id": "atomic-chat",
+          "discovered_at": "2026-12-21T06:10:11Z"
         }
       ],
       "url_aliases": []
@@ -40823,6 +40849,32 @@
       "url_aliases": []
     },
     {
+      "slug": "crypt-1a3ee60e",
+      "name": "Crypt",
+      "canonical_url": "https://anoma.ly/crypt",
+      "short_description": "Crypt: Email client.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Crypt",
+      "first_seen_at": "2026-12-21T06:10:55Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-21T06:10:55Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://anoma.ly/crypt",
+      "identity_evidence_text": "Crypt: your mail, on your machines",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/crypt",
+          "external_id": "crypt",
+          "discovered_at": "2026-12-21T06:10:11Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "cryptpad-e9f38658",
       "name": "CryptPad",
       "canonical_url": "https://cryptpad.org",
@@ -56684,6 +56736,32 @@
       "url_aliases": []
     },
     {
+      "slug": "easyeda-pro-4e8be630",
+      "name": "EasyEDA Pro",
+      "canonical_url": "https://pro.easyeda.com",
+      "short_description": "EasyEDA Pro: PCB and schematic design tool.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "EasyEDA Pro",
+      "first_seen_at": "2026-12-21T06:10:55Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-21T06:10:55Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://pro.easyeda.com",
+      "identity_evidence_text": "EasyEDA - Online PCB design & circuit simulator svg-batterysvg-battery-wifisvg-bookssvg-moresvg-pastesvg-pencilsvg-plantsvg-rulersvg-sharesvg-usereasyEDAlogosvg-double-arrow",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/easyeda-pro",
+          "external_id": "easyeda-pro",
+          "discovered_at": "2026-12-21T06:10:11Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "easygps-8118644d",
       "name": "EasyGPS",
       "canonical_url": "https://easygps.com",
@@ -60913,7 +60991,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-20T12:48:30Z",
+      "last_verified_at": "2026-12-21T06:10:56Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -123243,6 +123321,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/m/MiguelAngelRamirez/MyAgents/0.1.2/MiguelAngelRamirez.MyAgents.locale.en-US.yaml",
           "external_id": "MiguelAngelRamirez.MyAgents",
           "discovered_at": "2026-11-17T12:18:14Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "myagents-b221894a",
+      "name": "MyAgents",
+      "canonical_url": "https://myagents.io",
+      "short_description": "MyAgents: AI assistant and task automation workbench.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "MyAgents",
+      "first_seen_at": "2026-12-21T06:10:55Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-21T06:10:55Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://myagents.io",
+      "identity_evidence_text": "MyAgents — 开源 Agent 工作台与任务网络",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/myagents",
+          "external_id": "myagents",
+          "discovered_at": "2026-12-21T06:10:11Z"
         }
       ],
       "url_aliases": []
