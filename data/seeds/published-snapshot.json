@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-21T15:52:15.589Z",
+  "exported_at": "2026-12-21T16:05:01.946Z",
   "environment": "production",
-  "publication_revision": 9132,
+  "publication_revision": 9137,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -42799,6 +42799,32 @@
       "url_aliases": []
     },
     {
+      "slug": "dbcode-bfa0303a",
+      "name": "DBCode",
+      "canonical_url": "https://dbcode.io",
+      "short_description": "DBCode: Database client for SQL and NoSQL databases.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "DBCode",
+      "first_seen_at": "2026-12-21T16:03:59Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-21T16:03:59Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://dbcode.io",
+      "identity_evidence_text": "DBCode: a database client for 100+ databases, on the desktop, in VS Code or with your agents",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/dbcode",
+          "external_id": "dbcode",
+          "discovered_at": "2026-12-21T16:03:19Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "dbflux-43dab956",
       "name": "DBFlux",
       "canonical_url": "https://github.com/0xErwin1/dbflux",
@@ -60991,7 +61017,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-21T06:10:56Z",
+      "last_verified_at": "2026-12-21T16:04:00Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -197569,6 +197595,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/d/DavidEngelhart/Termpolis/1.63.0/DavidEngelhart.Termpolis.locale.en-US.yaml",
           "external_id": "DavidEngelhart.Termpolis",
           "discovered_at": "2026-11-17T12:16:51Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "tern-7b3db965",
+      "name": "Tern",
+      "canonical_url": "https://stencil.so/tern",
+      "short_description": "Tern: Terminal emulator.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Tern",
+      "first_seen_at": "2026-12-21T16:03:59Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-21T16:03:59Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://stencil.so/tern",
+      "identity_evidence_text": "Tern · Stencil",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/stencil-tern",
+          "external_id": "stencil-tern",
+          "discovered_at": "2026-12-21T16:03:19Z"
         }
       ],
       "url_aliases": []
