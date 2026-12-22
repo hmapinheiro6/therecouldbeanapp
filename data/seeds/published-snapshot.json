@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-22T23:22:57.930Z",
+  "exported_at": "2026-12-22T23:31:07.355Z",
   "environment": "production",
-  "publication_revision": 9158,
+  "publication_revision": 9163,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -61043,7 +61043,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-22T14:32:31Z",
+      "last_verified_at": "2026-12-22T23:30:35Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -144843,6 +144843,32 @@
       "url_aliases": []
     },
     {
+      "slug": "paperweight-985775aa",
+      "name": "Paperweight",
+      "canonical_url": "https://paperweight.email",
+      "short_description": "Paperweight: Inbox scanner for finding personal data held by companies.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Paperweight",
+      "first_seen_at": "2026-12-22T23:30:24Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-22T23:30:24Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://paperweight.email",
+      "identity_evidence_text": "Manage Your Digital Footprint | Paperweight",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/paperweight",
+          "external_id": "paperweight",
+          "discovered_at": "2026-12-22T23:29:27Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "papra-e7f8567a",
       "name": "Papra",
       "canonical_url": "https://papra.app",
@@ -185041,6 +185067,32 @@
           "source_url": "https://formulae.brew.sh/cask/sourcegit",
           "external_id": "sourcegit",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "sourcegit-83644d92",
+      "name": "SourceGit",
+      "canonical_url": "https://github.com/sourcegit-org/sourcegit",
+      "short_description": "SourceGit: Git GUI client.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "SourceGit",
+      "first_seen_at": "2026-12-22T23:29:59Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-22T23:29:59Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/sourcegit-org/sourcegit",
+      "identity_evidence_text": "GitHub - sourcegit-org/sourcegit: Windows/macOS/Linux GUI client for GIT users · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/sourcegit",
+          "external_id": "sourcegit",
+          "discovered_at": "2026-12-22T23:29:27Z"
         }
       ],
       "url_aliases": []
