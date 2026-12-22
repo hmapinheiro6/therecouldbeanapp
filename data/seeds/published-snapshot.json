@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-22T14:26:57.034Z",
+  "exported_at": "2026-12-22T14:33:17.665Z",
   "environment": "production",
-  "publication_revision": 9145,
+  "publication_revision": 9158,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -19990,6 +19990,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/x/xmn/BetterTrumpet/3.5.1/xmn.BetterTrumpet.locale.en-US.yaml",
           "external_id": "xmn.BetterTrumpet",
           "discovered_at": "2026-11-17T12:20:20Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "betterwispr-27cc82b2",
+      "name": "BetterWispr",
+      "canonical_url": "https://betterwispr.com",
+      "short_description": "BetterWispr: Voice dictation and meeting notes.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "BetterWispr",
+      "first_seen_at": "2026-12-22T14:32:30Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-22T14:32:30Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://betterwispr.com",
+      "identity_evidence_text": "BetterWispr: local dictation for macOS",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/betterwispr",
+          "external_id": "betterwispr",
+          "discovered_at": "2026-12-22T14:31:47Z"
         }
       ],
       "url_aliases": []
@@ -61017,7 +61043,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-22T00:58:48Z",
+      "last_verified_at": "2026-12-22T14:32:31Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -71860,6 +71886,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/h/HeroicGamesLauncher/GOGDL/1.4.0/HeroicGamesLauncher.GOGDL.locale.en-US.yaml",
           "external_id": "HeroicGamesLauncher.GOGDL",
           "discovered_at": "2026-11-17T12:17:29Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "gp-connect-c9edf72a",
+      "name": "GP Connect",
+      "canonical_url": "https://gpgui.com",
+      "short_description": "GP Connect: Unofficial GlobalProtect VPN client.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "GP Connect",
+      "first_seen_at": "2026-12-22T14:32:30Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-22T14:32:30Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://gpgui.com",
+      "identity_evidence_text": "GP Connect — Connect with confidence",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/gp-connect",
+          "external_id": "gp-connect",
+          "discovered_at": "2026-12-22T14:31:47Z"
         }
       ],
       "url_aliases": []
@@ -111324,6 +111376,32 @@
       "url_aliases": []
     },
     {
+      "slug": "magnitude-f486a5c8",
+      "name": "Magnitude",
+      "canonical_url": "https://magnitude.dev",
+      "short_description": "Magnitude: AI inference engine.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Magnitude",
+      "first_seen_at": "2026-12-22T14:32:30Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-22T14:32:30Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://magnitude.dev",
+      "identity_evidence_text": "Run powerful open models on the hardware you already own | Magnitude",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/magnitude",
+          "external_id": "magnitude",
+          "discovered_at": "2026-12-22T14:31:47Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "mail-in-a-box-805a436f",
       "name": "Mail-in-a-Box",
       "canonical_url": "https://mailinabox.email",
@@ -147885,6 +147963,32 @@
       "url_aliases": []
     },
     {
+      "slug": "pi-roam-5cc96a65",
+      "name": "Pi Roam",
+      "canonical_url": "https://pi.dev/roam",
+      "short_description": "Pi Roam: Shared workspace for AI agents.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Pi Roam",
+      "first_seen_at": "2026-12-22T14:32:30Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-22T14:32:30Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://pi.dev/roam",
+      "identity_evidence_text": "Pi Roam: craft anything, with anyone, anywhere",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/pi-roam",
+          "external_id": "pi-roam",
+          "discovered_at": "2026-12-22T14:31:47Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "pi-hole-63f2a525",
       "name": "Pi-hole",
       "canonical_url": "https://pi-hole.net",
@@ -164767,6 +164871,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/j/JonasJohn/RED/Beta/2.3/JonasJohn.RED.Beta.locale.en-US.yaml",
           "external_id": "JonasJohn.RED.Beta",
           "discovered_at": "2026-11-17T12:17:45Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "removemacai-b0ff7ff1",
+      "name": "RemoveMacAI",
+      "canonical_url": "https://github.com/omlahore/RemoveMacAI",
+      "short_description": "RemoveMacAI: Turns off Apple Intelligence and removes its models.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "RemoveMacAI",
+      "first_seen_at": "2026-12-22T14:32:30Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-22T14:32:30Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/omlahore/RemoveMacAI",
+      "identity_evidence_text": "GitHub - omlahore/RemoveMacAI: Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone. · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/removemacai",
+          "external_id": "removemacai",
+          "discovered_at": "2026-12-22T14:31:47Z"
         }
       ],
       "url_aliases": []
@@ -194363,6 +194493,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/d/Devart/TMetric/26.1.3/Devart.TMetric.locale.en-US.yaml",
           "external_id": "Devart.TMetric",
           "discovered_at": "2026-11-17T12:16:52Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "tnef-s-enough-0997c0e2",
+      "name": "TNEF's Enough",
+      "canonical_url": "https://joshjacob.com/mac-development/tnef.php",
+      "short_description": "TNEF's Enough: Read and extract files from Microsoft TNEF files.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "TNEF's Enough",
+      "first_seen_at": "2026-12-22T14:32:37Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-22T14:32:37Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://joshjacob.com/mac-development/tnef.php",
+      "identity_evidence_text": "Josh Jacob - TNEF's Enough for macOS",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/tnefs-enough",
+          "external_id": "tnefs-enough",
+          "discovered_at": "2026-12-22T14:31:47Z"
         }
       ],
       "url_aliases": []
