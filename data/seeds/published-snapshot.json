@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-22T00:52:43.967Z",
+  "exported_at": "2026-12-22T00:59:30.612Z",
   "environment": "production",
-  "publication_revision": 9137,
+  "publication_revision": 9144,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -61017,7 +61017,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-21T16:04:00Z",
+      "last_verified_at": "2026-12-22T00:58:48Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -63819,6 +63819,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/f/fjrevoredo/MiniDiarium/0.8.0/fjrevoredo.MiniDiarium.locale.en-US.yaml",
           "external_id": "fjrevoredo.MiniDiarium",
           "discovered_at": "2026-11-17T12:17:15Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "fenn-84e10676",
+      "name": "Fenn",
+      "canonical_url": "https://usefenn.com",
+      "short_description": "Fenn: File manager. Software application.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Fenn",
+      "first_seen_at": "2026-12-22T00:58:48Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-22T00:58:48Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://usefenn.com",
+      "identity_evidence_text": "Fenn — Private AI File Search for Mac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/fenn",
+          "external_id": "fenn",
+          "discovered_at": "2026-12-22T00:58:14Z"
         }
       ],
       "url_aliases": []
@@ -83651,6 +83677,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/f/fathah/HermesDesktop/0.7.8/fathah.HermesDesktop.locale.en-US.yaml",
           "external_id": "fathah.HermesDesktop",
           "discovered_at": "2026-11-17T12:17:15Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "hermes-conduit-f1ebedea",
+      "name": "Hermes Conduit",
+      "canonical_url": "https://hermesconduit.app/desktop",
+      "short_description": "Hermes Conduit: Desktop client for Hermes Agent.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Hermes Conduit",
+      "first_seen_at": "2026-12-22T00:58:48Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-22T00:58:48Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://hermesconduit.app/desktop",
+      "identity_evidence_text": "Hermes Agent for Mac, Windows and Linux: Conduit for desktop | Hermes Conduit",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/hermes-conduit",
+          "external_id": "hermes-conduit",
+          "discovered_at": "2026-12-22T00:58:14Z"
         }
       ],
       "url_aliases": []
@@ -108797,6 +108849,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/a/awakecoding/mcp-proxy-tool/0.2.0/awakecoding.mcp-proxy-tool.locale.en-US.yaml",
           "external_id": "awakecoding.mcp-proxy-tool",
           "discovered_at": "2026-11-17T12:16:23Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "mcpsafari-ca25c01e",
+      "name": "MCPSafari",
+      "canonical_url": "https://github.com/Epistates/MCPSafari",
+      "short_description": "MCPSafari: MCP server for Safari browser automation.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "MCPSafari",
+      "first_seen_at": "2026-12-22T00:58:47Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-22T00:58:47Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/Epistates/MCPSafari",
+      "identity_evidence_text": "GitHub - Epistates/MCPSafari: MCPSafari: Native Safari MCP Server for AI Agents · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/mcpsafari",
+          "external_id": "mcpsafari",
+          "discovered_at": "2026-12-22T00:58:14Z"
         }
       ],
       "url_aliases": []
