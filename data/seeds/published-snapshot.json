@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-23T06:20:49.668Z",
+  "exported_at": "2026-12-23T06:29:38.032Z",
   "environment": "production",
-  "publication_revision": 9163,
+  "publication_revision": 9168,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -61043,7 +61043,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-22T23:30:35Z",
+      "last_verified_at": "2026-12-23T06:28:47Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -70330,6 +70330,32 @@
           "source_url": "https://formulae.brew.sh/cask/freeyourmusic",
           "external_id": "freeyourmusic",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "freebuff-e83a843b",
+      "name": "Freebuff",
+      "canonical_url": "https://freebuff.com",
+      "short_description": "Freebuff: AI coding assistant.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Freebuff",
+      "first_seen_at": "2026-12-23T06:28:42Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-23T06:28:42Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://freebuff.com",
+      "identity_evidence_text": "Freebuff: One free AI for everything",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/freebuff",
+          "external_id": "freebuff",
+          "discovered_at": "2026-12-23T06:27:56Z"
         }
       ],
       "url_aliases": []
@@ -107289,6 +107315,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/m/mmckegg/loopdrop/3.0.1/mmckegg.loopdrop.locale.en-US.yaml",
           "external_id": "mmckegg.loopdrop",
           "discovered_at": "2026-11-17T12:19:02Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "loopcraft-7d430121",
+      "name": "LoopCraft",
+      "canonical_url": "https://github.com/storytold/loopcraft",
+      "short_description": "LoopCraft: Music production studio and beat maker.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "LoopCraft",
+      "first_seen_at": "2026-12-23T06:28:42Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-23T06:28:42Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/storytold/loopcraft",
+      "identity_evidence_text": "GitHub - storytold/loopcraft: LoopCraft: An open-source music production studio and beat maker written from scratch in pure Rust · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/loopcraft",
+          "external_id": "loopcraft",
+          "discovered_at": "2026-12-23T06:27:57Z"
         }
       ],
       "url_aliases": []
