@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-24T06:29:26.593Z",
+  "exported_at": "2026-12-24T06:39:33.772Z",
   "environment": "production",
-  "publication_revision": 9178,
+  "publication_revision": 9183,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -61069,7 +61069,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-23T23:28:17Z",
+      "last_verified_at": "2026-12-24T06:38:53Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -135134,6 +135134,32 @@
       "url_aliases": []
     },
     {
+      "slug": "omni-8b18f9e9",
+      "name": "Omni",
+      "canonical_url": "https://hanxiao.io/omni",
+      "short_description": "Omni: Semantic file search.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Omni",
+      "first_seen_at": "2026-12-24T06:38:52Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-24T06:38:52Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://hanxiao.io/omni",
+      "identity_evidence_text": "Omni: search your Mac by meaning",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/omni",
+          "external_id": "omni",
+          "discovered_at": "2026-12-24T06:38:24Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "omni-skills-d26ae135",
       "name": "Omni Skills",
       "canonical_url": "https://github.com/moatazhamada/ai-omni-skills",
@@ -181011,6 +181037,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/a/AlexShovkoplyas/SkyRoof/1.29/AlexShovkoplyas.SkyRoof.locale.en-US.yaml",
           "external_id": "AlexShovkoplyas.SkyRoof",
           "discovered_at": "2026-11-17T12:16:09Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "skyfall-efdaa363",
+      "name": "Skyfall",
+      "canonical_url": "https://skyfallmac.github.io",
+      "short_description": "Skyfall: Computer-use agent that runs on local models.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Skyfall",
+      "first_seen_at": "2026-12-24T06:38:52Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-24T06:38:52Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://skyfallmac.github.io",
+      "identity_evidence_text": "Skyfall for macOS",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/skyfall",
+          "external_id": "skyfall",
+          "discovered_at": "2026-12-24T06:38:24Z"
         }
       ],
       "url_aliases": []
