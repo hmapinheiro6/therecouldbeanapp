@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-24T09:16:38.738Z",
+  "exported_at": "2026-12-24T09:25:43.604Z",
   "environment": "production",
-  "publication_revision": 9183,
+  "publication_revision": 9184,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -138289,7 +138289,7 @@
       "search_aliases": "OpenOLAT",
       "first_seen_at": "2026-11-16T10:02:00Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-23T09:08:16Z",
+      "last_verified_at": "2026-12-24T09:24:59Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://openolat.com/?lang=en",
       "identity_evidence_text": "OpenOlat – Infinite learning",
