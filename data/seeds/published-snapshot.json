@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-26T13:30:57.480Z",
+  "exported_at": "2026-12-26T13:41:10.323Z",
   "environment": "production",
-  "publication_revision": 9194,
+  "publication_revision": 9201,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -58894,6 +58894,32 @@
       "url_aliases": []
     },
     {
+      "slug": "empryo-9320585b",
+      "name": "Empryo",
+      "canonical_url": "https://empryo.com",
+      "short_description": "Empryo: AI coding agent.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Empryo",
+      "first_seen_at": "2026-12-26T13:40:20Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-26T13:40:20Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://empryo.com",
+      "identity_evidence_text": "Empryo | AI coding harness for your subscription and your phone",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/empryo",
+          "external_id": "empryo",
+          "discovered_at": "2026-12-26T13:39:42Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "emsisoft-emergency-kit-23b89116",
       "name": "Emsisoft Emergency Kit",
       "canonical_url": "https://emsisoft.com/en/emergency-kit",
@@ -61069,7 +61095,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-26T06:33:15Z",
+      "last_verified_at": "2026-12-26T13:40:21Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -75084,6 +75110,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/h/Huerte/GitGo/1.11.0/Huerte.GitGo.locale.en-US.yaml",
           "external_id": "Huerte.GitGo",
           "discovered_at": "2026-11-17T12:17:30Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "githalo-35d0523f",
+      "name": "GitHalo",
+      "canonical_url": "https://github.com/chobitsX/githalo",
+      "short_description": "GitHalo: Git client for multi-repository projects.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "GitHalo",
+      "first_seen_at": "2026-12-26T13:40:20Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-26T13:40:20Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/chobitsX/githalo",
+      "identity_evidence_text": "GitHub - chobitsX/githalo: A fast, open-source Git client built with Rust & GPUI. Automatic nested repository discovery, multi-repo workspaces, cross-repository search, and visual diffs. Windows, macOS & Linux. · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/githalo",
+          "external_id": "githalo",
+          "discovered_at": "2026-12-26T13:39:42Z"
         }
       ],
       "url_aliases": []
@@ -168050,6 +168102,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/k/KDE/Rolisteam/1.10/KDE.Rolisteam.locale.en-US.yaml",
           "external_id": "KDE.Rolisteam",
           "discovered_at": "2026-11-17T12:17:48Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "rooftop-8ba3b454",
+      "name": "Rooftop",
+      "canonical_url": "https://rooftop.gg",
+      "short_description": "Rooftop: Voice chat and screen sharing.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Rooftop",
+      "first_seen_at": "2026-12-26T13:40:20Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-26T13:40:20Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://rooftop.gg",
+      "identity_evidence_text": "Rooftop · Just you, your friends, and voice",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/rooftop",
+          "external_id": "rooftop",
+          "discovered_at": "2026-12-26T13:39:42Z"
         }
       ],
       "url_aliases": []
