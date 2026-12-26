@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-26T06:19:25.935Z",
+  "exported_at": "2026-12-26T06:34:00.021Z",
   "environment": "production",
-  "publication_revision": 9189,
+  "publication_revision": 9192,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -61069,7 +61069,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-25T18:57:42Z",
+      "last_verified_at": "2026-12-26T06:33:15Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -194441,6 +194441,32 @@
           "source_url": "https://formulae.brew.sh/cask/ti-connect-ce",
           "external_id": "ti-connect-ce",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "ti-connect-ce-8b90ae84",
+      "name": "TI Connect™ CE",
+      "canonical_url": "https://education.ti.com/en/products/computer-software/ti-connect-ce-sw.html",
+      "short_description": "TI Connect™ CE: Connectivity software for the TI-84 Plus family of graphing calculators.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "TI Connect™ CE",
+      "first_seen_at": "2026-12-26T06:33:14Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-26T06:33:14Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://education.ti.com/en/products/computer-software/ti-connect-ce-sw.html",
+      "identity_evidence_text": "TI Connect™ CE Software Application | Texas Instruments",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/ti-connect-ce",
+          "external_id": "ti-connect-ce",
+          "discovered_at": "2026-12-26T06:32:30Z"
         }
       ],
       "url_aliases": []
