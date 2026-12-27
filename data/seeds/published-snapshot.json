@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-27T06:06:01.382Z",
+  "exported_at": "2026-12-27T06:25:38.049Z",
   "environment": "production",
-  "publication_revision": 9202,
+  "publication_revision": 9209,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -61095,7 +61095,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-26T22:21:13Z",
+      "last_verified_at": "2026-12-27T06:24:44Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -62771,6 +62771,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/c/CalicoPie/FamilyHistorian/7/7.0.24.1/CalicoPie.FamilyHistorian.7.locale.en-US.yaml",
           "external_id": "CalicoPie.FamilyHistorian.7",
           "discovered_at": "2026-11-17T12:16:37Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "fanbar-6c6587ff",
+      "name": "FanBar",
+      "canonical_url": "https://getfanbar.com",
+      "short_description": "FanBar: Menu bar temperature monitor and fan controller.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "FanBar",
+      "first_seen_at": "2026-12-27T06:24:43Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-27T06:24:43Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://getfanbar.com",
+      "identity_evidence_text": "FanBar — Free, Open-Source Mac Fan Control",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/fanbar",
+          "external_id": "fanbar",
+          "discovered_at": "2026-12-27T06:24:15Z"
         }
       ],
       "url_aliases": []
@@ -73810,6 +73836,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/o/OSGeo/GeoServer/3.0.2/OSGeo.GeoServer.locale.en-US.yaml",
           "external_id": "OSGeo.GeoServer",
           "discovered_at": "2026-11-17T12:19:10Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "geospoof-gps-4e8a307a",
+      "name": "GeoSpoof GPS",
+      "canonical_url": "https://geospoof.com/gps",
+      "short_description": "GeoSpoof GPS: Menu bar app that sets the GPS location of a connected iPhone.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "GeoSpoof GPS",
+      "first_seen_at": "2026-12-27T06:24:43Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-27T06:24:43Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://geospoof.com/gps",
+      "identity_evidence_text": "Download GeoSpoof GPS for Mac and Windows",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/geospoof-gps",
+          "external_id": "geospoof-gps",
+          "discovered_at": "2026-12-27T06:24:15Z"
         }
       ],
       "url_aliases": []
@@ -111449,6 +111501,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/e/Easybits/MagicDesktop/Kiosk/11.5.0.52/Easybits.MagicDesktop.Kiosk.locale.en-US.yaml",
           "external_id": "Easybits.MagicDesktop.Kiosk",
           "discovered_at": "2026-11-17T12:17:04Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "magic-switch-7831a2f1",
+      "name": "Magic Switch",
+      "canonical_url": "https://github.com/MegaManSec/magic-switch",
+      "short_description": "Magic Switch: Switch Bluetooth keyboards, mice and trackpads between computers.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Magic Switch",
+      "first_seen_at": "2026-12-27T06:24:43Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-27T06:24:43Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/MegaManSec/magic-switch",
+      "identity_evidence_text": "GitHub - MegaManSec/magic-switch: Magic Switch is a simple macOS menu bar utility that lets you quickly (and securely) switch Magic Keyboard, Magic Trackpad, Magic Mouse, and other Bluetooth peripherals between Macs with one click. · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/magic-switch",
+          "external_id": "magic-switch",
+          "discovered_at": "2026-12-27T06:24:15Z"
         }
       ],
       "url_aliases": []
