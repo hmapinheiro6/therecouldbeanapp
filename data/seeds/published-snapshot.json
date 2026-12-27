@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-27T13:43:23.248Z",
+  "exported_at": "2026-12-27T13:54:50.242Z",
   "environment": "production",
-  "publication_revision": 9211,
+  "publication_revision": 9218,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -48827,6 +48827,32 @@
       "url_aliases": []
     },
     {
+      "slug": "dictator-79ceedf1",
+      "name": "Dictator",
+      "canonical_url": "https://macos.telegram.org/dictator",
+      "short_description": "Dictator: Telegram AI agent and dictation tool.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Dictator",
+      "first_seen_at": "2026-12-27T13:54:03Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-27T13:54:03Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://macos.telegram.org/dictator",
+      "identity_evidence_text": "Dictator for macOS",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/dictator",
+          "external_id": "dictator",
+          "discovered_at": "2026-12-27T13:53:24Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "dictionaries-9f6d42c2",
       "name": "Dictionaries",
       "canonical_url": "https://dictionaries.io",
@@ -61095,7 +61121,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-27T06:24:44Z",
+      "last_verified_at": "2026-12-27T13:54:36Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -150339,6 +150365,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/k/kagg886/Pixiv-MultiPlatform/1.8.8/kagg886.Pixiv-MultiPlatform.locale.en-US.yaml",
           "external_id": "kagg886.Pixiv-MultiPlatform",
           "discovered_at": "2026-11-17T12:17:51Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "pixivbiu-eae1e7d5",
+      "name": "PixivBiu",
+      "canonical_url": "https://biu.tls.moe",
+      "short_description": "PixivBiu: Pixiv artwork browser and downloader.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "PixivBiu",
+      "first_seen_at": "2026-12-27T13:54:24Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-27T13:54:24Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://biu.tls.moe",
+      "identity_evidence_text": "PixivBiu — Open-source Pixiv browser & downloader",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/pixivbiu-app",
+          "external_id": "pixivbiu-app",
+          "discovered_at": "2026-12-27T13:53:24Z"
         }
       ],
       "url_aliases": []
@@ -243240,6 +243292,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/e/Exelearning/Exelearning/4.0.6/Exelearning.Exelearning.locale.en-US.yaml",
           "external_id": "Exelearning.Exelearning",
           "discovered_at": "2026-11-17T12:17:08Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "exist-db-e66ccc33",
+      "name": "eXist-db",
+      "canonical_url": "https://exist-db.org/exist/apps/homepage/index.html",
+      "short_description": "eXist-db: Native XML database and application platform.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "eXist-db",
+      "first_seen_at": "2026-12-27T13:54:06Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-27T13:54:06Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://exist-db.org/exist/apps/homepage/index.html",
+      "identity_evidence_text": "eXist-db - The Open Source Native XML Database",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/exist-db",
+          "external_id": "exist-db",
+          "discovered_at": "2026-12-27T13:53:24Z"
         }
       ],
       "url_aliases": []
