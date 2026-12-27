@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-27T06:41:03.680Z",
+  "exported_at": "2026-12-27T09:29:10.274Z",
   "environment": "production",
-  "publication_revision": 9209,
+  "publication_revision": 9211,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -87922,7 +87922,7 @@
       "search_aliases": "INGInious",
       "first_seen_at": "2026-11-16T10:05:13Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-26T09:06:31Z",
+      "last_verified_at": "2026-12-27T09:28:12Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://inginious.org/?lang=en",
       "identity_evidence_text": "Your online Teaching Assistant | INGInious",
@@ -138419,7 +138419,7 @@
       "search_aliases": "OpenOLAT",
       "first_seen_at": "2026-11-16T10:02:00Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-26T09:06:34Z",
+      "last_verified_at": "2026-12-27T09:28:15Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://openolat.com/?lang=en",
       "identity_evidence_text": "OpenOlat – Infinite learning",
