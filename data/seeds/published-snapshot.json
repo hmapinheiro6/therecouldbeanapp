@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-28T07:30:44.457Z",
+  "exported_at": "2026-12-28T10:26:30.476Z",
   "environment": "production",
-  "publication_revision": 9227,
+  "publication_revision": 9234,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -32540,6 +32540,32 @@
       "url_aliases": []
     },
     {
+      "slug": "cinny-3185e362",
+      "name": "Cinny",
+      "canonical_url": "https://cinny.in",
+      "short_description": "Cinny: Matrix client focusing primarily on simple, elegant and secure interface.",
+      "category_slug": "web-apps",
+      "audience": "Self-hosted software users",
+      "search_aliases": "Cinny",
+      "first_seen_at": "2026-12-28T10:25:42Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-28T10:25:42Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://cinny.in",
+      "identity_evidence_text": "Cinny | Site",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Awesome-Selfhosted (CC-BY-SA-3.0)",
+          "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "external_id": "3185e362dcb1643b1f8c93d6d62b045ad807fca1c765e07ee6cd3354457f49d3",
+          "discovered_at": "2026-12-28T10:25:21Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "cinny-desktop-420cad2c",
       "name": "Cinny desktop",
       "canonical_url": "https://github.com/cinnyapp/cinny-desktop",
@@ -59149,6 +59175,32 @@
           "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
           "external_id": "9970a4f24ec6afd50c322ac4858c9475c28b81357b2d5dd3fff693f30e2eaf83",
           "discovered_at": "2026-11-16T10:00:00Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "endurain-70f46117",
+      "name": "Endurain",
+      "canonical_url": "https://endurain.com",
+      "short_description": "Endurain: Fitness tracking service designed to give users full control over their data and hosting environment.",
+      "category_slug": "web-apps",
+      "audience": "Self-hosted software users",
+      "search_aliases": "Endurain",
+      "first_seen_at": "2026-12-28T10:25:40Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-28T10:25:40Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://endurain.com",
+      "identity_evidence_text": "Endurain, self-hosted fitness tracking you control",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Awesome-Selfhosted (CC-BY-SA-3.0)",
+          "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "external_id": "70f4611713fb00b92ea794f29d29446dd688d5bd59fa29a4d802ba8f31c8ea6c",
+          "discovered_at": "2026-12-28T10:25:21Z"
         }
       ],
       "url_aliases": []
@@ -138523,7 +138575,7 @@
       "search_aliases": "OpenOLAT",
       "first_seen_at": "2026-11-16T10:02:00Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-27T09:28:15Z",
+      "last_verified_at": "2026-12-28T10:25:44Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://openolat.com/?lang=en",
       "identity_evidence_text": "OpenOlat – Infinite learning",
@@ -235068,6 +235120,32 @@
           "source_url": "https://formulae.brew.sh/cask/znote",
           "external_id": "znote",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "znuny-548690e6",
+      "name": "Znuny",
+      "canonical_url": "https://znuny.org",
+      "short_description": "Znuny: Web-based ticketing system for customer service, help desk and IT service management (fork of OTRS).",
+      "category_slug": "web-apps",
+      "audience": "Self-hosted software users",
+      "search_aliases": "Znuny",
+      "first_seen_at": "2026-12-28T10:25:43Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-28T10:25:43Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://znuny.org",
+      "identity_evidence_text": "Znuny - Open Source Service Desk",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Awesome-Selfhosted (CC-BY-SA-3.0)",
+          "source_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "external_id": "548690e63480b70dc4f411a290dd440c036aa802247ad2723b51fe2fa631d9be",
+          "discovered_at": "2026-12-28T10:25:21Z"
         }
       ],
       "url_aliases": []
