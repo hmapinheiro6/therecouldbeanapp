@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-28T07:02:18.422Z",
+  "exported_at": "2026-12-28T07:19:33.291Z",
   "environment": "production",
-  "publication_revision": 9218,
+  "publication_revision": 9227,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -57672,6 +57672,32 @@
       "url_aliases": []
     },
     {
+      "slug": "egron-97391bd9",
+      "name": "Egron",
+      "canonical_url": "https://getegron.com",
+      "short_description": "Egron: Firewall and network monitor.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Egron",
+      "first_seen_at": "2026-12-28T07:18:44Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-28T07:18:44Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://getegron.com",
+      "identity_evidence_text": "Egron: Free, Open-Source Firewall for Mac",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/egron",
+          "external_id": "egron",
+          "discovered_at": "2026-12-28T07:18:15Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "eh-s-clipboard-79d57748",
       "name": "Eh's clipboard",
       "canonical_url": "https://github.com/huhuhuhuheh/ehclipboard",
@@ -61121,7 +61147,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-27T13:54:36Z",
+      "last_verified_at": "2026-12-28T07:18:45Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -66553,6 +66579,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/f/FlaxEngine/Flax/1.0/FlaxEngine.Flax.locale.en-US.yaml",
           "external_id": "FlaxEngine.Flax",
           "discovered_at": "2026-11-17T12:17:12Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "flectar-mail-8f92dc55",
+      "name": "Flectar Mail",
+      "canonical_url": "https://flectar.com/mail",
+      "short_description": "Flectar Mail: Email client.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Flectar Mail",
+      "first_seen_at": "2026-12-28T07:18:45Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-28T07:18:45Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://flectar.com/mail",
+      "identity_evidence_text": "Flectar Mail, a fast and native email appAppleAppleAndroidAppleAndroidAppleAndroidAppleAndroidApple",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/flectar-mail",
+          "external_id": "flectar-mail",
+          "discovered_at": "2026-12-28T07:18:15Z"
         }
       ],
       "url_aliases": []
@@ -85159,6 +85211,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/n/Noxxider/Holdkey/0.1.35/Noxxider.Holdkey.locale.en-US.yaml",
           "external_id": "Noxxider.Holdkey",
           "discovered_at": "2026-11-17T12:19:08Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "holeberry-f9562ba6",
+      "name": "Holeberry",
+      "canonical_url": "https://github.com/pedrovieira/Holeberry",
+      "short_description": "Holeberry: Menu bar app to monitor and control Pi-hole instances.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Holeberry",
+      "first_seen_at": "2026-12-28T07:18:44Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-28T07:18:44Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/pedrovieira/Holeberry",
+      "identity_evidence_text": "GitHub - pedrovieira/Holeberry: A native and modern macOS menu bar app to monitor and control your Pi-hole instances · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/holeberry",
+          "external_id": "holeberry",
+          "discovered_at": "2026-12-28T07:18:15Z"
         }
       ],
       "url_aliases": []
@@ -178273,6 +178351,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/r/RockinChaos/Shiru/6.2.1/RockinChaos.Shiru.locale.en-US.yaml",
           "external_id": "RockinChaos.Shiru",
           "discovered_at": "2026-11-17T12:19:35Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "shiyin-62f0007f",
+      "name": "Shiyin",
+      "canonical_url": "https://shiyin.weibuilds.com",
+      "short_description": "Shiyin: Meeting recorder and transcription tool.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Shiyin 拾音",
+      "first_seen_at": "2026-12-28T07:18:44Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-28T07:18:44Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://shiyin.weibuilds.com",
+      "identity_evidence_text": "拾音 Shiyin｜Mac 會議記錄、逐字稿 app，免費開源、錄音不上傳",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/shiyin",
+          "external_id": "shiyin",
+          "discovered_at": "2026-12-28T07:18:15Z"
         }
       ],
       "url_aliases": []
