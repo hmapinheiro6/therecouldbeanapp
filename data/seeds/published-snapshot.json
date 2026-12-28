@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-28T22:47:07.831Z",
+  "exported_at": "2026-12-28T22:56:25.028Z",
   "environment": "production",
-  "publication_revision": 9234,
+  "publication_revision": 9237,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -29129,6 +29129,32 @@
           "source_url": "https://formulae.brew.sh/cask/capy",
           "external_id": "capy",
           "discovered_at": "2026-12-10T03:32:32Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "capybar-daa56161",
+      "name": "CapyBar",
+      "canonical_url": "https://github.com/stepn1k/CapyBar",
+      "short_description": "CapyBar: Menu bar manager.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "CapyBar",
+      "first_seen_at": "2026-12-28T22:55:35Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-28T22:55:35Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://github.com/stepn1k/CapyBar",
+      "identity_evidence_text": "GitHub - stepn1k/CapyBar: Lightweight menu bar manager for macOS 27 · GitHub",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/capybar",
+          "external_id": "capybar",
+          "discovered_at": "2026-12-28T22:54:48Z"
         }
       ],
       "url_aliases": []
@@ -61199,7 +61225,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-28T07:18:45Z",
+      "last_verified_at": "2026-12-28T22:55:35Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
