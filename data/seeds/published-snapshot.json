@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-30T06:55:21.407Z",
+  "exported_at": "2026-12-30T07:08:35.882Z",
   "environment": "production",
-  "publication_revision": 9240,
+  "publication_revision": 9253,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -58504,6 +58504,32 @@
       "url_aliases": []
     },
     {
+      "slug": "elevenai-56dcd3dc",
+      "name": "ElevenAI",
+      "canonical_url": "https://elevenlabs.io/elevenai",
+      "short_description": "ElevenAI: Meeting transcription and dictation tool.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "ElevenAI",
+      "first_seen_at": "2026-12-30T07:07:50Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-30T07:07:50Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://elevenlabs.io/elevenai",
+      "identity_evidence_text": "ElevenAI: AI Meeting Notes And Dictation For Mac And Windows",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/elevenai",
+          "external_id": "elevenai",
+          "discovered_at": "2026-12-30T07:06:50Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "elevenclock-46fcf661",
       "name": "ElevenClock",
       "canonical_url": "https://github.com/marticliment/ElevenClock",
@@ -58733,6 +58759,32 @@
           "source_url": "https://formulae.brew.sh/cask/elpass",
           "external_id": "elpass",
           "discovered_at": "2026-11-16T10:00:06Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "elyx-30f50a43",
+      "name": "Elyx",
+      "canonical_url": "https://elyx.design",
+      "short_description": "Elyx: Design tool for user interfaces.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Elyx",
+      "first_seen_at": "2026-12-30T07:07:43Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-30T07:07:43Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://elyx.design",
+      "identity_evidence_text": "Elyx — Design with your agents, right where you build",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/elyx",
+          "external_id": "elyx",
+          "discovered_at": "2026-12-30T07:06:50Z"
         }
       ],
       "url_aliases": []
@@ -61225,7 +61277,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-29T07:37:43Z",
+      "last_verified_at": "2026-12-30T07:08:09Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -100396,6 +100448,32 @@
       "url_aliases": []
     },
     {
+      "slug": "kurlo-22fe47f2",
+      "name": "Kurlo",
+      "canonical_url": "https://kurlo.dev",
+      "short_description": "Kurlo: API client. Software application.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Kurlo",
+      "first_seen_at": "2026-12-30T07:07:42Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-30T07:07:42Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://kurlo.dev",
+      "identity_evidence_text": "Kurlo — free, open-source API client and Postman alternative",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/kurlo",
+          "external_id": "kurlo",
+          "discovered_at": "2026-12-30T07:06:50Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "kusto-terminal-b39c3185",
       "name": "Kusto Terminal",
       "canonical_url": "https://github.com/basaba/kusto-terminal",
@@ -107341,6 +107419,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/l/LongAT/LongATTest/1.0.0/LongAT.LongATTest.locale.en-US.yaml",
           "external_id": "LongAT.LongATTest",
           "discovered_at": "2026-11-17T12:17:57Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "longbridge-pro-efbe7075",
+      "name": "Longbridge Pro",
+      "canonical_url": "https://longbridge.com/desktop",
+      "short_description": "Longbridge Pro: Stock trading platform.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Longbridge Pro",
+      "first_seen_at": "2026-12-30T07:08:09Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-30T07:08:09Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://longbridge.com/desktop",
+      "identity_evidence_text": "Longbridge Pro Desktop",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/longbridge",
+          "external_id": "longbridge",
+          "discovered_at": "2026-12-30T07:06:50Z"
         }
       ],
       "url_aliases": []
@@ -124439,6 +124543,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/r/Rphasical/MyUtils/1.3.0/Rphasical.MyUtils.locale.en-US.yaml",
           "external_id": "Rphasical.MyUtils",
           "discovered_at": "2026-11-17T12:19:35Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "myxterm-112661ab",
+      "name": "MyXterm",
+      "canonical_url": "https://myxterm.org",
+      "short_description": "MyXterm: Terminal and remote desktop client.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "MyXterm",
+      "first_seen_at": "2026-12-30T07:07:29Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-30T07:07:29Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://myxterm.org",
+      "identity_evidence_text": "MyXterm: free open-source SSH client for Mac, Windows, Linux",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/myxterm",
+          "external_id": "myxterm",
+          "discovered_at": "2026-12-30T07:06:50Z"
         }
       ],
       "url_aliases": []
@@ -185925,6 +186055,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/k/KYDronePilot/SpaceEye/1.2.1/KYDronePilot.SpaceEye.locale.en-US.yaml",
           "external_id": "KYDronePilot.SpaceEye",
           "discovered_at": "2026-11-17T12:17:48Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "spaceeye-5e6c4360",
+      "name": "SpaceEye",
+      "canonical_url": "https://spaceeye.app",
+      "short_description": "SpaceEye: Live satellite imagery of Earth as desktop wallpaper.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "SpaceEye",
+      "first_seen_at": "2026-12-30T07:07:33Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-30T07:07:33Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://spaceeye.app",
+      "identity_evidence_text": "SpaceEye: Live satellite wallpaper for Mac and Windows",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/spaceeye",
+          "external_id": "spaceeye",
+          "discovered_at": "2026-12-30T07:06:50Z"
         }
       ],
       "url_aliases": []
