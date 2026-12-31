@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-31T06:55:45.850Z",
+  "exported_at": "2026-12-31T07:12:24.507Z",
   "environment": "production",
-  "publication_revision": 9256,
+  "publication_revision": 9259,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -61277,7 +61277,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-30T19:52:36Z",
+      "last_verified_at": "2026-12-31T07:11:35Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -195923,6 +195923,32 @@
           "source_url": "https://formulae.brew.sh/cask/tabletist",
           "external_id": "tabletist",
           "discovered_at": "2026-12-01T03:02:34Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "tabletist-356adad4",
+      "name": "Tabletist",
+      "canonical_url": "https://tabletist.com",
+      "short_description": "Tabletist: Database client for PostgreSQL, MySQL, SQLite, BigQuery and data files.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Tabletist",
+      "first_seen_at": "2026-12-31T07:11:34Z",
+      "announced_at": null,
+      "last_verified_at": "2026-12-31T07:11:34Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://tabletist.com",
+      "identity_evidence_text": "Tabletist, a database client for you and your agents",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/tabletist",
+          "external_id": "tabletist",
+          "discovered_at": "2026-12-31T07:11:06Z"
         }
       ],
       "url_aliases": []
