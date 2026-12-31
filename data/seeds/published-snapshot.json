@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-31T20:03:10.832Z",
+  "exported_at": "2026-12-31T20:09:57.413Z",
   "environment": "production",
-  "publication_revision": 9263,
+  "publication_revision": 9264,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -61277,7 +61277,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2026-12-31T07:11:35Z",
+      "last_verified_at": "2026-12-31T20:09:25Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
