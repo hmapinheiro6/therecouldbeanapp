@@ -1,7 +1,7 @@
 {
-  "exported_at": "2027-01-01T20:09:24.146Z",
+  "exported_at": "2027-01-01T20:24:11.761Z",
   "environment": "production",
-  "publication_revision": 9267,
+  "publication_revision": 9270,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -61277,7 +61277,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2027-01-01T07:32:51Z",
+      "last_verified_at": "2027-01-01T20:23:14Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -160191,6 +160191,32 @@
           "source_url": "https://formulae.brew.sh/cask/quitter",
           "external_id": "quitter",
           "discovered_at": "2026-12-03T08:07:45Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "quiver-launcher-860184b5",
+      "name": "Quiver Launcher",
+      "canonical_url": "https://quiverlauncher.com",
+      "short_description": "Quiver Launcher: Launcher for PC game ports and recompilations.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Quiver Launcher",
+      "first_seen_at": "2027-01-01T20:23:13Z",
+      "announced_at": null,
+      "last_verified_at": "2027-01-01T20:23:13Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://quiverlauncher.com",
+      "identity_evidence_text": "Quiver Launcher | Recomps, Source Ports and PC Ports",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/quiver",
+          "external_id": "quiver",
+          "discovered_at": "2027-01-01T20:22:29Z"
         }
       ],
       "url_aliases": []
