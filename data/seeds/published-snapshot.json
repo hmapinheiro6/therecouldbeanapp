@@ -1,7 +1,7 @@
 {
-  "exported_at": "2027-01-02T06:52:04.440Z",
+  "exported_at": "2027-01-02T07:00:36.387Z",
   "environment": "production",
-  "publication_revision": 9270,
+  "publication_revision": 9281,
   "products": [
     {
       "slug": "net-codecontracts-6514d1a5",
@@ -61277,7 +61277,7 @@
       "search_aliases": "ExifRenamer",
       "first_seen_at": "2026-12-04T08:08:18Z",
       "announced_at": null,
-      "last_verified_at": "2027-01-01T20:23:14Z",
+      "last_verified_at": "2027-01-02T06:59:35Z",
       "verification_scope": "identity",
       "identity_evidence_url": "https://qdev.de/?forcelang=en&location=mac%2Fexifrenamer",
       "identity_evidence_text": "qdev.de - ExifRenamer",
@@ -84743,6 +84743,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/h/HiggX/QFCLI/0.4.4-beta/HiggX.QFCLI.locale.en-US.yaml",
           "external_id": "HiggX.QFCLI",
           "discovered_at": "2026-11-17T12:17:29Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "high-d-84326247",
+      "name": "High-D",
+      "canonical_url": "https://high-d.com",
+      "short_description": "High-D: Interactive analysis of multivariate data with parallel coordinates.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "High-D",
+      "first_seen_at": "2027-01-02T06:59:36Z",
+      "announced_at": null,
+      "last_verified_at": "2027-01-02T06:59:36Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://high-d.com",
+      "identity_evidence_text": "High-D – Explore multidimensional dataParallel coordinates",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/high-d",
+          "external_id": "high-d",
+          "discovered_at": "2027-01-02T06:59:04Z"
         }
       ],
       "url_aliases": []
@@ -115492,6 +115518,32 @@
       "url_aliases": []
     },
     {
+      "slug": "meeting-transcriber-dd564564",
+      "name": "Meeting Transcriber",
+      "canonical_url": "https://meetingtranscriber.app",
+      "short_description": "Meeting Transcriber: On-device meeting recorder and transcriber.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Meeting Transcriber",
+      "first_seen_at": "2027-01-02T06:59:33Z",
+      "announced_at": null,
+      "last_verified_at": "2027-01-02T06:59:33Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://meetingtranscriber.app",
+      "identity_evidence_text": "Meeting Transcriber",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/meetingtranscriber",
+          "external_id": "meetingtranscriber",
+          "discovered_at": "2027-01-02T06:59:04Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "meetingbar-6c9d5e88",
       "name": "MeetingBar",
       "canonical_url": "https://github.com/leits/MeetingBar",
@@ -140830,6 +140882,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/c/CrossTech/OrbitSwipe/1.5.3/CrossTech.OrbitSwipe.locale.en-US.yaml",
           "external_id": "CrossTech.OrbitSwipe",
           "discovered_at": "2026-11-17T12:16:45Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "orca-4113e687",
+      "name": "Orca",
+      "canonical_url": "https://orca.dev",
+      "short_description": "Orca: IDE for AI coding agents.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "Orca",
+      "first_seen_at": "2027-01-02T06:59:33Z",
+      "announced_at": null,
+      "last_verified_at": "2027-01-02T06:59:33Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://orca.dev",
+      "identity_evidence_text": "Orca — The Agent IDE for Parallel Coding Agents",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/stablyai-orca",
+          "external_id": "stablyai-orca",
+          "discovered_at": "2027-01-02T06:59:04Z"
         }
       ],
       "url_aliases": []
@@ -205578,6 +205656,32 @@
       "url_aliases": []
     },
     {
+      "slug": "treemap-f3975558",
+      "name": "TreeMap",
+      "canonical_url": "https://treemap.com",
+      "short_description": "TreeMap: Interactive visualisation of hierarchical data as treemaps.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "TreeMap",
+      "first_seen_at": "2027-01-02T06:59:36Z",
+      "announced_at": null,
+      "last_verified_at": "2027-01-02T06:59:36Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://treemap.com",
+      "identity_evidence_text": "TreeMap – Visualize hierarchical dataA treemap",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/treemap",
+          "external_id": "treemap",
+          "discovered_at": "2027-01-02T06:59:04Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
       "slug": "treesize-33effa75",
       "name": "TreeSize",
       "canonical_url": "https://jam-software.com/treesize",
@@ -209775,6 +209879,32 @@
           "source_url": "https://github.com/microsoft/winget-pkgs/blob/master/manifests/d/Drrakendu78/UniCreate/1.0.9/Drrakendu78.UniCreate.locale.en-US.yaml",
           "external_id": "Drrakendu78.UniCreate",
           "discovered_at": "2026-11-17T12:16:59Z"
+        }
+      ],
+      "url_aliases": []
+    },
+    {
+      "slug": "unifi-os-server-a52a339f",
+      "name": "UniFi OS Server",
+      "canonical_url": "https://ui.com/download/software/unifi-os-server",
+      "short_description": "UniFi OS Server: Self-hosted server for managing UniFi networks and devices.",
+      "category_slug": "desktop-apps",
+      "audience": "Desktop software users",
+      "search_aliases": "UniFi OS Server",
+      "first_seen_at": "2027-01-02T06:59:35Z",
+      "announced_at": null,
+      "last_verified_at": "2027-01-02T06:59:35Z",
+      "verification_scope": "identity",
+      "identity_evidence_url": "https://ui.com/download/software/unifi-os-server",
+      "identity_evidence_text": "Software Downloads - Ubiquiti",
+      "capabilities": [],
+      "sources": [
+        {
+          "source_type": "feed",
+          "source_name": "Homebrew Cask (BSD-2-Clause)",
+          "source_url": "https://formulae.brew.sh/cask/unifi-os-server",
+          "external_id": "unifi-os-server",
+          "discovered_at": "2027-01-02T06:59:04Z"
         }
       ],
       "url_aliases": []
